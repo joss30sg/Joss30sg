@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**Desarrollador Full-Stack** | **ASP.NET Core 9 & Angular 20+** | **Clean Architecture**
+**Desarrollador Full-Stack** | **ASP.NET Core 9 & Angular 20+ & React 18+** | **Clean Architecture**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseph-sagastegui-garc%C3%ADa-95737869?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github)](https://github.com/joss30sg)
@@ -16,7 +16,7 @@
 
 ## 🚀 Sobre Mí
 
-Soy un desarrollador Full-Stack especializado en **ASP.NET Core 9** y **Angular 20+**, con enfoque en:
+Soy un desarrollador Full-Stack especializado en **ASP.NET Core 9**, **Angular 20+** y **React 18+**, con enfoque en:
 
 - 🏗️ **Arquitectura Limpia** - SOLID, Design Patterns, DDD
 - 🧪 **Testing** - Cobertura completa, TDD
@@ -35,11 +35,13 @@ Soy un desarrollador Full-Stack especializado en **ASP.NET Core 9** y **Angular 
 ![.NET Core](https://img.shields.io/badge/.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![Entity Framework](https://img.shields.io/badge/Entity%20Framework-512BD4?style=flat&logo=dotnet&logoColor=white)
+![Dapper](https://img.shields.io/badge/Dapper-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white)
 ![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat)
 
 ### Frontend
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat&logo=reactivex&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
@@ -49,6 +51,7 @@ Soy un desarrollador Full-Stack especializado en **ASP.NET Core 9** y **Angular 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazon-aws&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white)
 
@@ -74,7 +77,7 @@ Soy un desarrollador Full-Stack especializado en **ASP.NET Core 9** y **Angular 
 |----------|-------------|-------------|------|
 | **🛒 Carrito de Compras** | E-Commerce Full-Stack con JWT auth, CRUD, Testing | ASP.NET Core 9, Angular 20, xUnit, 5000+ LOC | [Ver →](https://github.com/joss30sg/APiCarritoDeCompras) |
 | **📋 CRUD de Pedidos** | Sistema completo de gestión de pedidos | C#, .NET Core, SQL | [Ver →](https://github.com/joss30sg/Crud-de-Pedidos) |
-| **✅ API Gestión Tareas** | API REST moderno para gestión de tareas | ASP.NET Core, REST API | [Ver →](https://github.com/joss30sg/ApiGestionTarea) |
+| **✅ API Gestión Tareas** | API REST moderno para gestión de tareas | ASP.NET Core, REST API, React CLI | [Ver →](https://github.com/joss30sg/ApiGestionTarea) |
 | **📦 CRUD Inventario** | Sistema de control y gestión de inventario | C#, .NET Core, SQL Server | [Ver →](https://github.com/joss30sg/Crud-Inventario) |
 
 ### 📌 Cómo Fijar Estos Proyectos en tu Perfil
