@@ -61,11 +61,11 @@ Soy un desarrollador Full-Stack especializado en **ASP.NET Core 9**, **Angular 2
 
 <div align="center">
 
-![Josep Sagastegui García's GitHub Stats](https://github-readme-stats.vercel.app/api?username=joss30sg&show_icons=true&theme=radical&hide_border=true&count_private=true)
+![Joseph's GitHub Stats](https://github-readme-stats.vercel.app/api?username=joss30sg&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true&cache_seconds=900)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=joss30sg&layout=compact&theme=radical&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=joss30sg&layout=compact&theme=radical&hide_border=true&langs_count=8&cache_seconds=900)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=joss30sg&theme=radical&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=joss30sg&theme=radical&hide_border=true&cache_seconds=900)
 
 </div>
 
@@ -79,6 +79,7 @@ Soy un desarrollador Full-Stack especializado en **ASP.NET Core 9**, **Angular 2
 | **📋 CRUD de Pedidos** | Sistema completo de gestión de pedidos | C#, .NET Core, SQL | [Ver →](https://github.com/joss30sg/Crud-de-Pedidos) |
 | **✅ API Gestión Tareas** | API REST moderno para gestión de tareas | ASP.NET Core, REST API, React CLI | [Ver →](https://github.com/joss30sg/ApiGestionTarea) |
 | **📦 CRUD Inventario** | Sistema de control y gestión de inventario | C#, .NET Core, SQL Server | [Ver →](https://github.com/joss30sg/Crud-Inventario) |
+| **🏭 Gestión de Inventarios** | Sistema integral con auth JWT, roles, Docker, OWASP | .NET 8, React 18, SQL Server, Docker | [Ver →](https://github.com/joss30sg/GestionInventarios) |
 
 ### 📌 Cómo Fijar Estos Proyectos en tu Perfil
 
