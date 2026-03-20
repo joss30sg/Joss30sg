@@ -61,11 +61,13 @@ Soy un desarrollador Full-Stack especializado en **ASP.NET Core 9**, **Angular 2
 
 <div align="center">
 
-![Joseph's GitHub Stats](https://github-readme-stats.vercel.app/api?username=joss30sg&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true&cache_seconds=900)
+![Joseph's GitHub Stats](https://github-readme-stats.vercel.app/api?username=joss30sg&show_icons=true&theme=radical&hide_border=true&locale=es)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=joss30sg&layout=compact&theme=radical&hide_border=true&langs_count=8&cache_seconds=900)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=joss30sg&layout=compact&theme=radical&hide_border=true&langs_count=10&locale=es)
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=joss30sg&theme=radical&hide_border=true&cache_seconds=900)
+![GitHub Streak](https://streak-stats.demolab.com/?user=joss30sg&theme=radical&hide_border=true&locale=es&date_format=j%20M%5B%20Y%5D)
+
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=joss30sg&theme=redical&hide_border=true&area=true)](https://github.com/joss30sg)
 
 </div>
 
@@ -75,11 +77,11 @@ Soy un desarrollador Full-Stack especializado en **ASP.NET Core 9**, **Angular 2
 
 | Proyecto | Descripción | Tecnologías | Link |
 |----------|-------------|-------------|------|
-| **🛒 Carrito de Compras** | E-Commerce Full-Stack con JWT auth, CRUD, Testing | ASP.NET Core 9, Angular 20, xUnit, 5000+ LOC | [Ver →](https://github.com/joss30sg/APiCarritoDeCompras) |
-| **📋 CRUD de Pedidos** | Sistema completo de gestión de pedidos | C#, .NET Core, SQL | [Ver →](https://github.com/joss30sg/Crud-de-Pedidos) |
-| **✅ API Gestión Tareas** | API REST moderno para gestión de tareas | ASP.NET Core, REST API, React CLI | [Ver →](https://github.com/joss30sg/ApiGestionTarea) |
-| **📦 CRUD Inventario** | Sistema de control y gestión de inventario | C#, .NET Core, SQL Server | [Ver →](https://github.com/joss30sg/Crud-Inventario) |
-| **🏭 Gestión de Inventarios** | Sistema integral con auth JWT, roles, Docker, OWASP | .NET 8, React 18, SQL Server, Docker | [Ver →](https://github.com/joss30sg/GestionInventarios) |
+| **🛒 Carrito de Compras** | E-Commerce Full-Stack con JWT auth, CRUD, Dapper, Testing | ASP.NET Core 9, Angular 20, xUnit, Dapper | [Ver →](https://github.com/joss30sg/APiCarritoDeCompras) |
+| **🏭 Gestión de Inventarios** | Sistema integral con JWT, roles, Docker, OWASP, Testing Coverage | .NET 8, React 18, SQL Server, Docker | [Ver →](https://github.com/joss30sg/GestionInventarios) |
+| **📋 CRUD de Pedidos** | Gestión de pedidos con JWT, roles, FluentValidation, Serilog | ASP.NET Core 8, React 18, EF Core, JWT | [Ver →](https://github.com/joss30sg/Crud-de-Pedidos) |
+| **✅ API Gestión Tareas** | API REST Full-Stack con 61 tests, OWASP 7/10, Edge Cases | .NET 8, React Native Web, Dapper, SQL Server | [Ver →](https://github.com/joss30sg/ApiGestionTarea) |
+| **📦 CRUD Inventario** | CRUD MVC con Stored Procedures, FluentValidation, Serilog | ASP.NET Core 8 MVC, EF Core, SQL Server, Bootstrap | [Ver →](https://github.com/joss30sg/Crud-Inventario) |
 
 ### 📌 Cómo Fijar Estos Proyectos en tu Perfil
 
