@@ -62,22 +62,22 @@ Soy un desarrollador Full-Stack especializado en **ASP.NET Core 9**, **Angular 2
 <div align="center">
 
 <a href="https://github.com/joss30sg">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=joss30sg&show_icons=true&theme=radical&hide_border=true&locale=es&include_all_commits=true" alt="Joseph's GitHub Stats" width="49%" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=joss30sg&show_icons=true&theme=radical&hide_border=true&locale=es&count_private=true&v=20260329" alt="Joseph's GitHub Stats" width="49%" />
 </a>
 <a href="https://github.com/joss30sg">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=joss30sg&layout=compact&theme=radical&hide_border=true&langs_count=10&locale=es" alt="Top Languages" width="49%" />
-</a>
-
-<br/>
-
-<a href="https://github.com/joss30sg">
-  <img src="https://streak-stats.demolab.com/?user=joss30sg&theme=radical&hide_border=true&locale=es&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" width="60%" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=joss30sg&layout=compact&theme=radical&hide_border=true&langs_count=10&locale=es&v=20260329" alt="Top Languages" width="49%" />
 </a>
 
 <br/>
 
 <a href="https://github.com/joss30sg">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=joss30sg&theme=redical&hide_border=true&area=true" alt="GitHub Activity Graph" width="95%" />
+  <img src="https://streak-stats.demolab.com/?user=joss30sg&theme=radical&hide_border=true&locale=es&date_format=j%20M%5B%20Y%5D&exclude_days=&v=2026032901" alt="GitHub Streak" width="60%" />
+</a>
+
+<br/>
+
+<a href="https://github.com/joss30sg">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=joss30sg&theme=redical&hide_border=true&area=true&v=20260329" alt="GitHub Activity Graph" width="95%" />
 </a>
 
 </div>
@@ -173,7 +173,23 @@ entender y mantener sin necesidad de hacerte preguntas"
 
 ---
 
-## 📞 Contacto
+## � Últimas Actualizaciones
+
+| Fecha | Cambio | Tipo |
+|-------|--------|------|
+| Mar 2026 | GitHub Stats responsive para web y móvil | ✨ feat |
+| Mar 2026 | Instancia sigma-five estable para GitHub Stats | 🔧 fix |
+| Mar 2026 | Activity Graph y top 10 lenguajes en estadísticas | ✨ feat |
+| Mar 2026 | Streak Stats con servicio actualizado (demolab) | 🔧 fix |
+| Mar 2026 | Agregado proyecto Gestión de Inventarios | 📝 docs |
+| Mar 2026 | Badge de Dapper en tecnologías Backend | ✨ feat |
+| Mar 2026 | Badge de AWS en DevOps & Tools | ✨ feat |
+| Mar 2026 | React 18+ como especialidad en perfil | ✨ feat |
+| Mar 2026 | LinkedIn en badges de contacto | ✨ feat |
+
+---
+
+## �📞 Contacto
 
 <div align="center">
 
