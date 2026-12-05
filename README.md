@@ -2,13 +2,13 @@
 
 <div align="center">
 
-**Desarrollador Full-Stack** | **ASP.NET Core 9 & Angular 20+ & React 18+** | **Clean Architecture**
+**Desarrollador Full-Stack** · ASP.NET Core 9 · Java 17 / Spring Boot 3 · Angular 20+ · React 18+
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseph-sagastegui-garc%C3%ADa-95737869?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseph-sagastegui-garc%C3%ADa-95737869)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github)](https://github.com/joss30sg)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:joss30sg@github.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:***REMOVED***)
 
-**Creando soluciones escalables, testadas y de calidad**
+*Creo soluciones escalables, probadas y fáciles de mantener.*
 
 </div>
 
@@ -16,44 +16,226 @@
 
 ## 🚀 Sobre Mí
 
-Soy un desarrollador Full-Stack especializado en **ASP.NET Core 9**, **Angular 20+** y **React 18+**, con enfoque en:
+Desarrollo aplicaciones de punta a punta: APIs en **.NET** y **Java**, interfaces en **Angular** y **React**,
+y despliegue con **Docker** y la nube (**Azure**, **AWS**). Me enfoco en:
 
-- 🏗️ **Arquitectura Limpia** - SOLID, Design Patterns, DDD
-- 🧪 **Testing** - Cobertura completa, TDD
-- 📚 **Buenas Prácticas** - Código mantenible y escalable
-- 🔐 **Seguridad** - JWT, CORS, OWASP
-- 📱 **Full-Stack** - Backend → Frontend → DevOps
-
-> **Creo código que otros desarrolladores aman mantener**
+- 🏗️ **Arquitectura limpia:** SOLID, patrones de diseño y DDD
+- 🧪 **Pruebas:** unitarias y de integración, con cobertura medida
+- 🔐 **Seguridad:** JWT, OAuth2, CORS y buenas prácticas OWASP
+- 📚 **Documentación:** README claros, Swagger y colecciones de Postman
 
 ---
 
 ## 🛠️ Tecnologías
 
-### Backend
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)
-![.NET Core](https://img.shields.io/badge/.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white)
-![Entity Framework](https://img.shields.io/badge/Entity%20Framework-512BD4?style=flat&logo=dotnet&logoColor=white)
-![Dapper](https://img.shields.io/badge/Dapper-512BD4?style=flat&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white)
-![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat)
+| Área | Herramientas |
+|---|---|
+| **Backend .NET** | ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white) ![Entity Framework](https://img.shields.io/badge/Entity%20Framework-512BD4?style=flat&logo=dotnet&logoColor=white) ![Dapper](https://img.shields.io/badge/Dapper-512BD4?style=flat&logo=dotnet&logoColor=white) ![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat) |
+| **Backend Java** | ![Java](https://img.shields.io/badge/Java%2017-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white) ![Spring WebFlux](https://img.shields.io/badge/Spring%20WebFlux-6DB33F?style=flat&logo=spring&logoColor=white) ![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=flat&logo=junit5&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white) |
+| **Bases de datos** | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white) ![H2](https://img.shields.io/badge/H2%20%2F%20R2DBC-09476B?style=flat) |
+| **Frontend** | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat&logo=reactivex&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) |
+| **DevOps y nube** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazon-aws&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white) |
 
-### Frontend
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat&logo=reactivex&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+---
 
-### DevOps & Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazon-aws&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white)
+## ⭐ Proyecto Destacado
+
+### 🛡️ Productos de Aseguradoras · Microservicio reactivo con Java 17
+
+<div align="center">
+
+[![Demo en vivo](https://img.shields.io/badge/Demo%20en%20vivo-Swagger%20UI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://product-service.bravesmoke-0e1e50b8.eastus.azurecontainerapps.io/swagger-ui/index.html)
+[![Código](https://img.shields.io/badge/C%C3%B3digo-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/joss30sg/Crud-con-Java-17-Productos)
+[![Documentación](https://img.shields.io/badge/Documentaci%C3%B3n-README-0A66C2?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/joss30sg/Crud-con-Java-17-Productos/blob/master/backend/README.md)
+[![Imagen Docker](https://img.shields.io/badge/Imagen-GHCR-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://github.com/joss30sg/Crud-con-Java-17-Productos/pkgs/container/crud-con-java-17-productos)
+
+[![CI](https://github.com/joss30sg/Crud-con-Java-17-Productos/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Crud-con-Java-17-Productos/actions/workflows/ci.yml)
+[![Publicación Docker](https://github.com/joss30sg/Crud-con-Java-17-Productos/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/joss30sg/Crud-con-Java-17-Productos/actions/workflows/docker-publish.yml)
+
+</div>
+
+**Qué es:** una API REST para administrar el catálogo de productos de seguros (vida, salud, vehicular, hogar,
+viajes y accidentes): crear, consultar, editar y eliminar productos, con usuarios y roles.
+Está desplegada en **Azure Container Apps**.
+
+| | |
+|---|---|
+| ⚙️ **Stack** | Java 17 · Spring Boot 3.5 · WebFlux · Spring Data R2DBC · H2 |
+| 🔐 **Seguridad** | Spring Security · JWT / OAuth2 Resource Server · roles ADMIN y USER |
+| 🧪 **Calidad** | 165 tests (JUnit 5, Reactor Test) · cobertura mínima del 70% con JaCoCo |
+| 🚀 **DevOps** | Docker y docker-compose · CI en Windows, Linux y macOS · imagen en GHCR · Azure |
+| 📄 **API** | Documentada con OpenAPI / Swagger UI · colección de Postman |
+
+#### 🧭 ¿Cómo lo pruebo?
+
+| Opción | Para qué sirve | Qué necesitas |
+|---|---|---|
+| **A. Ver la demo en Azure** | Recorrer la documentación de la API en Swagger | Solo el navegador |
+| **B. Ejecutarlo en tu máquina** | Probar todos los endpoints con tus propias credenciales | Docker y un archivo `.env` |
+| **C. Desplegar tu copia en Azure** | Tener tu propia API pública con el mismo `.env` | Docker, Azure CLI y una suscripción de Azure |
+
+> 🔒 Las credenciales de la demo son privadas y no se publican. Para ejecutar los endpoints usa la opción B o C:
+> tú eliges usuario y contraseña en tu `.env`. Nunca subas ese archivo a GitHub ni compartas sus valores.
+
+<details>
+<summary><b>A. Ver la demo en Azure</b></summary>
+
+<br/>
+
+1. Abre la [demo en Swagger UI](https://product-service.bravesmoke-0e1e50b8.eastus.azurecontainerapps.io/swagger-ui/index.html).
+2. La primera carga puede tardar 30–45 segundos: el servicio se apaga cuando no se usa y vuelve a arrancar.
+3. Revisa los endpoints, los modelos de datos y los códigos de respuesta.
+
+</details>
+
+<details>
+<summary><b>B. Ejecutarlo en tu máquina con tu propio <code>.env</code></b></summary>
+
+<br/>
+
+No necesitas Java, solo [Docker Desktop](https://www.docker.com/products/docker-desktop/).
+
+**1. Clona el repositorio**
+
+```bash
+git clone https://github.com/joss30sg/Crud-con-Java-17-Productos.git
+cd Crud-con-Java-17-Productos
+```
+
+**2. Crea tu archivo `.env`** en la raíz, junto a `docker-compose.yml`, y escribe **tus** valores:
+
+```properties
+APP_JWT_SECRET=<mínimo 32 caracteres aleatorios>
+APP_ADMIN_USER=admin
+APP_ADMIN_PASSWORD=<elige una contraseña>
+APP_VIEWER_USER=consulta
+APP_VIEWER_PASSWORD=<elige otra contraseña>
+DB_USERNAME=product_user
+DB_PASSWORD=<elige una contraseña>
+```
+
+Para generar el `APP_JWT_SECRET`:
+
+```bash
+openssl rand -hex 32                                                                 # Linux, macOS o Git Bash
+[Convert]::ToHexString([Security.Cryptography.RandomNumberGenerator]::GetBytes(32))  # PowerShell 7
+```
+
+El proyecto ya ignora el `.env` en Git. Si no lo creas, el contenedor genera credenciales aleatorias y las
+muestra con `docker compose logs product-service`.
+
+**3. Levanta el servicio**
+
+```bash
+docker compose up -d --build
+docker compose ps        # espera a que STATUS diga "healthy"
+```
+
+**4. Ingresa en Swagger**
+
+1. Abre http://localhost:8080 (redirige a Swagger UI).
+2. Pulsa **Authorize** y escribe el usuario y la contraseña de tu `.env`:
+   - `APP_ADMIN_USER` / `APP_ADMIN_PASSWORD` → rol **ADMIN**: crear, editar y eliminar
+   - `APP_VIEWER_USER` / `APP_VIEWER_PASSWORD` → rol **USER**: solo consultar
+3. Elige un endpoint y pulsa **Try it out** → **Execute**. Swagger pide el token JWT y lo envía por ti.
+
+Para detenerlo: `docker compose down` (con `-v` también borra los datos).
+
+</details>
+
+<details>
+<summary><b>C. Desplegar tu propia copia en Azure con el mismo <code>.env</code></b></summary>
+
+<br/>
+
+Usa la imagen ya publicada en GHCR y los valores de tu `.env`. En Azure las contraseñas se guardan como
+**secretos** de la Container App, no como texto visible. Los comandos son para Bash (en Windows, Git Bash).
+
+**1. Carga tu `.env` en la terminal e inicia sesión**
+
+```bash
+set -a; source .env; set +a
+az login
+az extension add --name containerapp --upgrade
+```
+
+**2. Crea el grupo de recursos y el entorno**
+
+```bash
+az group create --name rg-productos --location eastus
+az containerapp env create --name env-productos --resource-group rg-productos --location eastus
+```
+
+**3. Crea la aplicación con tus secretos**
+
+```bash
+az containerapp create \
+  --name product-service --resource-group rg-productos --environment env-productos \
+  --image ghcr.io/joss30sg/crud-con-java-17-productos:1.0.0 \
+  --target-port 8080 --ingress external \
+  --cpu 0.5 --memory 1.0Gi --min-replicas 0 --max-replicas 1 \
+  --secrets jwt-secret="$APP_JWT_SECRET" admin-password="$APP_ADMIN_PASSWORD" \
+            viewer-password="$APP_VIEWER_PASSWORD" db-password="$DB_PASSWORD" \
+  --env-vars SPRING_PROFILES_ACTIVE=docker APP_DOCS_ENABLED=true \
+             APP_ADMIN_USER="$APP_ADMIN_USER" APP_VIEWER_USER="$APP_VIEWER_USER" DB_USERNAME="$DB_USERNAME" \
+             APP_JWT_SECRET=secretref:jwt-secret APP_ADMIN_PASSWORD=secretref:admin-password \
+             APP_VIEWER_PASSWORD=secretref:viewer-password DB_PASSWORD=secretref:db-password
+```
+
+**4. Abre tu Swagger**
+
+```bash
+echo "https://$(az containerapp show --name product-service --resource-group rg-productos \
+  --query properties.configuration.ingress.fqdn -o tsv)/swagger-ui/index.html"
+```
+
+Ingresa con **Authorize** usando el mismo usuario y contraseña de tu `.env`, igual que en local.
+
+> `--min-replicas 0` apaga la app cuando no se usa (menor costo, primera carga más lenta). La base H2 vive
+> dentro del contenedor: los datos se reinician cuando la app se reinicia.
+> Para borrar todo: `az group delete --name rg-productos`.
+
+</details>
+
+<details>
+<summary><b>📋 Endpoints de la API</b></summary>
+
+<br/>
+
+| Método | Ruta | Rol |
+|---|---|---|
+| `POST` | `/api/v1/auth/token` | público |
+| `GET` | `/api/v1/insurance-products?page=0&size=20` | USER, ADMIN |
+| `GET` | `/api/v1/insurance-products/all` | USER, ADMIN |
+| `GET` | `/api/v1/insurance-products/{id}` | USER, ADMIN |
+| `POST` | `/api/v1/insurance-products` | ADMIN |
+| `PUT` | `/api/v1/insurance-products/{id}` (con `If-Match`) | ADMIN |
+| `DELETE` | `/api/v1/insurance-products/{id}` | ADMIN |
+
+Pegar la URL de la API directamente en el navegador devuelve `401`, porque así no se envía el token.
+
+</details>
+
+📖 **Más en el README del proyecto:**
+[Inicio rápido](https://github.com/joss30sg/Crud-con-Java-17-Productos/blob/master/backend/README.md#1-inicio-rápido) ·
+[Docker](https://github.com/joss30sg/Crud-con-Java-17-Productos/blob/master/backend/README.md#2-compilar-y-ejecutar-con-docker) ·
+[Tests y cobertura](https://github.com/joss30sg/Crud-con-Java-17-Productos/blob/master/backend/README.md#4-tests-y-reporte-de-cobertura) ·
+[Endpoints](https://github.com/joss30sg/Crud-con-Java-17-Productos/blob/master/backend/README.md#5-endpoints) ·
+[cURL y Postman](https://github.com/joss30sg/Crud-con-Java-17-Productos/blob/master/backend/README.md#6-ejemplos-de-consumo-curl-y-postman) ·
+[Swagger UI](https://github.com/joss30sg/Crud-con-Java-17-Productos/blob/master/backend/README.md#swagger-ui) ·
+[Arquitectura](https://github.com/joss30sg/Crud-con-Java-17-Productos/blob/master/backend/README.md#7-arquitectura-y-decisiones)
+
+---
+
+## 📂 Otros Proyectos
+
+| Proyecto | Qué hace | Tecnologías | Link |
+|----------|----------|-------------|------|
+| **🛒 Carrito de Compras** | E-commerce full-stack con login JWT, CRUD y pruebas | ASP.NET Core 9, Angular 20, xUnit, Dapper | [Ver →](https://github.com/joss30sg/APiCarritoDeCompras) |
+| **🏭 Gestión de Inventarios** | Sistema con JWT, roles, Docker, OWASP y cobertura de pruebas | .NET 8, React 18, SQL Server, Docker | [Ver →](https://github.com/joss30sg/GestionInventarios) |
+| **📋 CRUD de Pedidos** | Gestión de pedidos con JWT, roles, FluentValidation y Serilog | ASP.NET Core 8, React 18, EF Core | [Ver →](https://github.com/joss30sg/Crud-de-Pedidos) |
+| **✅ API Gestión Tareas** | API REST full-stack con 61 tests y casos límite | .NET 8, React Native Web, Dapper, SQL Server | [Ver →](https://github.com/joss30sg/ApiGestionTarea) |
+| **📦 CRUD Inventario** | CRUD MVC con procedimientos almacenados, FluentValidation y Serilog | ASP.NET Core 8 MVC, EF Core, SQL Server, Bootstrap | [Ver →](https://github.com/joss30sg/Crud-Inventario) |
 
 ---
 
@@ -62,134 +244,49 @@ Soy un desarrollador Full-Stack especializado en **ASP.NET Core 9**, **Angular 2
 <div align="center">
 
 <a href="https://github.com/joss30sg">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=joss30sg&show_icons=true&theme=radical&hide_border=true&locale=es&count_private=true&cache_seconds=0&v=1775090958" alt="Joseph's GitHub Stats" width="49%" />
-</a>
-<a href="https://github.com/joss30sg">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=joss30sg&layout=compact&theme=radical&hide_border=true&langs_count=10&locale=es&cache_seconds=0&v=1775090958" alt="Top Languages" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joss30sg&theme=radical" alt="Resumen y contribuciones en GitHub" width="95%" />
 </a>
 
 <br/>
 
 <a href="https://github.com/joss30sg">
-  <img src="https://streak-stats.demolab.com/?user=joss30sg&theme=radical&hide_border=true&locale=es&date_format=j%20M%5B%20Y%5D&cache_seconds=0&v=1775090958" alt="GitHub Streak" width="60%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=joss30sg&theme=radical" alt="Estadísticas de GitHub" width="49%" />
+</a>
+<a href="https://github.com/joss30sg">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=joss30sg&theme=radical" alt="Lenguajes más usados" width="49%" />
 </a>
 
 <br/>
 
 <a href="https://github.com/joss30sg">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=joss30sg&theme=redical&hide_border=true&area=true&cache_seconds=0&v=1775090958" alt="GitHub Activity Graph" width="95%" />
+  <img src="https://streak-stats.demolab.com/?user=joss30sg&theme=radical&hide_border=true&locale=es&date_format=j%20M%5B%20Y%5D&cache_seconds=0&v=1775090958" alt="Racha de contribuciones" width="60%" />
 </a>
 
 </div>
 
 ---
 
-## 📌 Proyectos Destacados (STAR ME! ⭐)
+## 🎯 Cómo Trabajo
 
-| Proyecto | Descripción | Tecnologías | Link |
-|----------|-------------|-------------|------|
-| **🛒 Carrito de Compras** | E-Commerce Full-Stack con JWT auth, CRUD, Dapper, Testing | ASP.NET Core 9, Angular 20, xUnit, Dapper | [Ver →](https://github.com/joss30sg/APiCarritoDeCompras) |
-| **🏭 Gestión de Inventarios** | Sistema integral con JWT, roles, Docker, OWASP, Testing Coverage | .NET 8, React 18, SQL Server, Docker | [Ver →](https://github.com/joss30sg/GestionInventarios) |
-| **📋 CRUD de Pedidos** | Gestión de pedidos con JWT, roles, FluentValidation, Serilog | ASP.NET Core 8, React 18, EF Core, JWT | [Ver →](https://github.com/joss30sg/Crud-de-Pedidos) |
-| **✅ API Gestión Tareas** | API REST Full-Stack con 61 tests, OWASP 7/10, Edge Cases | .NET 8, React Native Web, Dapper, SQL Server | [Ver →](https://github.com/joss30sg/ApiGestionTarea) |
-| **📦 CRUD Inventario** | CRUD MVC con Stored Procedures, FluentValidation, Serilog | ASP.NET Core 8 MVC, EF Core, SQL Server, Bootstrap | [Ver →](https://github.com/joss30sg/Crud-Inventario) |
+| Backend | Frontend | DevOps y nube |
+|---|---|---|
+| APIs REST escalables | Componentes reutilizables | Git y GitHub Flow |
+| Repository, Factory, CQRS | RxJS y programación reactiva | Docker y docker-compose |
+| JWT y OAuth2 | Interceptores y guards | CI/CD con GitHub Actions |
+| Pruebas y cobertura | Diseño responsive | Azure y AWS |
+| Optimización de base de datos | UX/UI cuidada | Linux |
 
-### 📌 Cómo Fijar Estos Proyectos en tu Perfil
+> *"El mejor código es aquel que otros desarrolladores pueden entender y mantener sin necesidad de hacerte preguntas."*
+>
+> Legibilidad > Inteligencia · Simplicidad > Complejidad · Probado > No probado · Documentado > Adivinado
 
-1. Ve a: https://github.com/joss30sg
-2. Haz clic en **"Customize your pins"**
-3. Selecciona tus 6 mejores proyectos (máximo pineable)
-4. ¡Listo! Aparecerán destacados en tu perfil
+### 🌱 Aprendiendo Actualmente
 
----
-
-## 🎯 Mi Enfoque
-
-- ✅ **Código Limpio** - SOLID, DRY, KISS
-- ✅ **Testing** - Pruebas unitarias, integración, E2E  
-- ✅ **Performance** - Optimización y escalabilidad
-- ✅ **Documentación** - README, comentarios, Swagger
-- ✅ **DevOps** - Git, Docker, CI/CD
+Microservicios con Kubernetes · Domain-Driven Design · Azure y AWS · OAuth2 avanzado · Caching y rendimiento
 
 ---
 
-## 🌱 Aprendiendo Actualmente
-
-- 🔄 **Microservicios** - Docker, Kubernetes
-- 📊 **DDD** - Domain Driven Design
-- 🚀 **Cloud** - Azure, AWS
-- 🔐 **OAuth2** - Seguridad avanzada
-- 📈 **Performance** - Caching, Async/Await
-
----
-
-## 💼 Mis Especialidades
-
-### Desarrollo Backend
-✅ Diseño de APIs REST escalables  
-✅ Patrones: Repository, Factory, CQRS  
-✅ Autenticación JWT & OAuth2  
-✅ Testing y cobertura de código  
-✅ Optimización de BD
-
-### Desarrollo Frontend
-✅ Componentes Angular reutilizables  
-✅ RxJS, Observables & Reactive Programming  
-✅ Interceptores y Guards  
-✅ Diseño responsive mobile-first  
-✅ UX/UI optimizado
-
-### DevOps & Cloud
-✅ Git y GitHub Workflow  
-✅ Docker (dockerización)  
-✅ CI/CD Pipeline  
-✅ Azure / AWS Basics  
-✅ Linux Server Management
-
----
-
-## 🎓 Mi Filosofía de Código
-
-```
-"El mejor código es aquel que otros desarrolladores pueden
-entender y mantener sin necesidad de hacerte preguntas"
-```
-
-**Principios:**
-- Legibilidad > Inteligencia
-- Simplicidad > Complejidad
-- Testado > No testado
-- Documentado > Adivinanza
-
----
-
-## 💡 Lo Que Me Motiva
-
-✨ Resolver problemas complejos con soluciones elegantes  
-✨ Aprender nuevas herramientas y technologías  
-✨ Compartir conocimiento con otros devs  
-✨ Crear software que impacte positivamente  
-✨ Mejorar continuamente mi craft
-
----
-
-## � Últimas Actualizaciones
-
-| Fecha | Cambio | Tipo |
-|-------|--------|------|
-| Mar 2026 | GitHub Stats responsive para web y móvil | ✨ feat |
-| Mar 2026 | Instancia sigma-five estable para GitHub Stats | 🔧 fix |
-| Mar 2026 | Activity Graph y top 10 lenguajes en estadísticas | ✨ feat |
-| Mar 2026 | Streak Stats con servicio actualizado (demolab) | 🔧 fix |
-| Mar 2026 | Agregado proyecto Gestión de Inventarios | 📝 docs |
-| Mar 2026 | Badge de Dapper en tecnologías Backend | ✨ feat |
-| Mar 2026 | Badge de AWS en DevOps & Tools | ✨ feat |
-| Mar 2026 | React 18+ como especialidad en perfil | ✨ feat |
-| Mar 2026 | LinkedIn en badges de contacto | ✨ feat |
-
----
-
-## �📞 Contacto
+## 📞 Contacto
 
 <div align="center">
 
@@ -197,27 +294,39 @@ entender y mantener sin necesidad de hacerte preguntas"
 |-----------|------|
 | **GitHub** | [@joss30sg](https://github.com/joss30sg) |
 | **Email** | ***REMOVED*** |
-| **LinkedIn** | [joseph-sagastegui-garcía](https://www.linkedin.com/in/joseph-sagastegui-garc%C3%ADa-95737869?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) |
+| **LinkedIn** | [joseph-sagastegui-garcía](https://www.linkedin.com/in/joseph-sagastegui-garc%C3%ADa-95737869) |
 
 </div>
+
+<details>
+<summary><b>📅 Últimas actualizaciones</b></summary>
+
+<br/>
+
+| Fecha | Cambio | Tipo |
+|-------|--------|------|
+| Dic 2026 | GitHub Stats con servicios activos (los anteriores dejaron de funcionar) | 🔧 fix |
+| Dic 2026 | Portafolio reorganizado: guías desplegables y opción para desplegar en Azure con tu `.env` | ✨ feat |
+| Dic 2026 | Guía para probar el proyecto de aseguradoras en local con tu propio `.env` | 📝 docs |
+| Dic 2026 | Guía de Swagger, endpoints y enlaces al README del proyecto de aseguradoras | 📝 docs |
+| Dic 2026 | Tarjeta destacada con demo en vivo (Swagger en Azure) del proyecto de aseguradoras | ✨ feat |
+| Dic 2026 | Agregado proyecto Productos de Aseguradoras (Java 17 + Spring WebFlux) | 📝 docs |
+| Dic 2026 | Badges de Java 17, Spring Boot, WebFlux, JUnit 5 y Maven | ✨ feat |
+| Mar 2026 | GitHub Stats responsive para web y móvil | ✨ feat |
+| Mar 2026 | Activity Graph y top 10 lenguajes en estadísticas | ✨ feat |
+| Mar 2026 | Agregado proyecto Gestión de Inventarios | 📝 docs |
+| Mar 2026 | Badges de Dapper, AWS y LinkedIn | ✨ feat |
+
+</details>
 
 ---
 
 <div align="center">
 
-## ⭐ Si Te Gusta Mi Trabajo
-
-Considera dar una **estrella** ⭐ a mis repositorios  
-¡Motiva mucho continuar creando proyectos de calidad!
-
-### 🚀 Visita Mi Perfil
-
-**[github.com/joss30sg](https://github.com/joss30sg)**
-
----
+⭐ **Si te gusta mi trabajo, dale una estrella a mis repositorios** ⭐
 
 ![Profile Views](https://komarev.com/ghpvc/?username=joss30sg&color=blueviolet)
 
-**Última actualización:** Marzo 2026 | Construido con ❤️
+**Última actualización:** Diciembre 2026 · Construido con ❤️
 
 </div>
