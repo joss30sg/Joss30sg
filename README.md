@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**Desarrollador Full-Stack** · ASP.NET Core 9 · Java 17 / Spring Boot 3 · Angular 20+ · React 18+
+**Desarrollador Full-Stack** · .NET (ASP.NET Core) y Java (Spring Boot) · Angular y React · Microservicios en Azure
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseph-sagastegui-garc%C3%ADa-95737869)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github)](https://github.com/joss30sg)
@@ -243,24 +243,16 @@ Pegar la URL de la API directamente en el navegador devuelve `401`, porque así 
 
 <div align="center">
 
-<a href="https://github.com/joss30sg">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joss30sg&theme=radical" alt="Resumen y contribuciones en GitHub" width="95%" />
-</a>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joss30sg&theme=radical" alt="Resumen y contribuciones en GitHub" width="95%" />
 
 <br/>
 
-<a href="https://github.com/joss30sg">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=joss30sg&theme=radical" alt="Estadísticas de GitHub" width="49%" />
-</a>
-<a href="https://github.com/joss30sg">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=joss30sg&theme=radical" alt="Lenguajes más usados" width="49%" />
-</a>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=joss30sg&theme=radical" alt="Estadísticas de GitHub" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=joss30sg&theme=radical" alt="Lenguajes más usados" width="49%" />
 
 <br/>
 
-<a href="https://github.com/joss30sg">
-  <img src="https://streak-stats.demolab.com/?user=joss30sg&theme=radical&hide_border=true&locale=es&date_format=j%20M%5B%20Y%5D&cache_seconds=0&v=1775090958" alt="Racha de contribuciones" width="60%" />
-</a>
+<img src="https://streak-stats.demolab.com/?user=joss30sg&theme=radical&hide_border=true&locale=es&date_format=j%20M%5B%20Y%5D&cache_seconds=0&v=1775090958" alt="Racha de contribuciones" width="60%" />
 
 </div>
 
@@ -292,7 +284,6 @@ Microservicios con Kubernetes · Domain-Driven Design · Azure y AWS · OAuth2 a
 
 | Plataforma | Link |
 |-----------|------|
-| **GitHub** | [@joss30sg](https://github.com/joss30sg) |
 | **Email** | ***REMOVED*** |
 | **LinkedIn** | [joseph-sagastegui-garcía](https://www.linkedin.com/in/joseph-sagastegui-garc%C3%ADa-95737869) |
 
