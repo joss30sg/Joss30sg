@@ -23,9 +23,10 @@ Guía para mantener el portafolio y la demo en Azure. El portafolio es el `READM
 | **Sobre Mí** | Presentación corta y enfoque |
 | **Tecnologías** | Badges agrupados por área (.NET, Java, bases de datos, frontend, DevOps) |
 | **Proyecto Destacado** | Tarjeta de Productos de Aseguradoras: botones, resumen y 3 formas de probarlo (A, B, C) en secciones desplegables |
-| **Otros Proyectos** | Tabla con los demás repositorios |
+| **Otros Proyectos** | Tabla con los demás repositorios, su número de pruebas y el estado de su CI |
+| **Prácticas Comprobables** | Resumen de pruebas, CI, arquitectura, seguridad y despliegue, con dónde verificarlo |
 | **GitHub Stats** | Estadísticas, lenguajes, racha y gráfico de actividad |
-| **Cómo Trabajo** | Especialidades, filosofía y lo que estoy aprendiendo |
+| **Cómo Trabajo** | Especialidades, filosofía y próximos pasos |
 | **Contacto** | GitHub, email y LinkedIn, y el historial de cambios (desplegable) |
 
 ---
@@ -60,7 +61,7 @@ Solo deben aparecer valores de ejemplo (`<...>`) o textos de la guía.
 **Proyecto normal:** agrega una fila en **"📂 Otros Proyectos"**:
 
 ```markdown
-| **🔧 Nombre** | Qué hace, en una línea | Tecnologías | [Ver →](https://github.com/joss30sg/repositorio) |
+| **🔧 Nombre** | Qué hace, en una línea | Tecnologías | Nº de pruebas | [![CI](https://github.com/joss30sg/repositorio/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/repositorio/actions/workflows/ci.yml) | [Ver →](https://github.com/joss30sg/repositorio) |
 ```
 
 **Proyecto con demo en vivo:** copia la tarjeta de **"⭐ Proyecto Destacado"** y cambia el título, los
@@ -205,3 +206,4 @@ actual en segundos) y haz push.
 - CRUD de Pedidos: https://github.com/joss30sg/Crud-de-Pedidos
 - API Gestión Tareas: https://github.com/joss30sg/ApiGestionTarea
 - CRUD Inventario: https://github.com/joss30sg/Crud-Inventario
+- LinkedIn: https://www.linkedin.com/in/joseph-sagastegui-g

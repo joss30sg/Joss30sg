@@ -4,7 +4,7 @@
 
 **Desarrollador Full-Stack** · .NET (ASP.NET Core) y Java (Spring Boot) · Angular y React · Microservicios en Azure
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseph-sagastegui-garc%C3%ADa-95737869)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseph-sagastegui-g)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github)](https://github.com/joss30sg)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:***REMOVED***)
 
@@ -229,13 +229,31 @@ Pegar la URL de la API directamente en el navegador devuelve `401`, porque así 
 
 ## 📂 Otros Proyectos
 
-| Proyecto | Qué hace | Tecnologías | Link |
-|----------|----------|-------------|------|
-| **🛒 Carrito de Compras** | E-commerce full-stack con login JWT, CRUD y pruebas | ASP.NET Core 9, Angular 20, xUnit, Dapper | [Ver →](https://github.com/joss30sg/APiCarritoDeCompras) |
-| **🏭 Gestión de Inventarios** | Sistema con JWT, roles, Docker, OWASP y cobertura de pruebas | .NET 8, React 18, SQL Server, Docker | [Ver →](https://github.com/joss30sg/GestionInventarios) |
-| **📋 CRUD de Pedidos** | Gestión de pedidos con JWT, roles, FluentValidation y Serilog | ASP.NET Core 8, React 18, EF Core | [Ver →](https://github.com/joss30sg/Crud-de-Pedidos) |
-| **✅ API Gestión Tareas** | API REST full-stack con 61 tests y casos límite | .NET 8, React Native Web, Dapper, SQL Server | [Ver →](https://github.com/joss30sg/ApiGestionTarea) |
-| **📦 CRUD Inventario** | CRUD MVC con procedimientos almacenados, FluentValidation y Serilog | ASP.NET Core 8 MVC, EF Core, SQL Server, Bootstrap | [Ver →](https://github.com/joss30sg/Crud-Inventario) |
+| Proyecto | Qué hace | Tecnologías | Pruebas | CI | Link |
+|----------|----------|-------------|---------|----|------|
+| **🛒 Carrito de Compras** | E-commerce full-stack con login JWT, CQRS y pruebas | ASP.NET Core 9, MediatR, Angular 21, xUnit, Vitest | 105 | [![CI](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml) | [Ver →](https://github.com/joss30sg/APiCarritoDeCompras) |
+| **🏭 Gestión de Inventarios** | Sistema con JWT, roles, reportes PDF, Docker y OWASP | .NET 8, EF Core, React 18 + Vite, SQL Server, Docker | 82 | [![CI](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml) | [Ver →](https://github.com/joss30sg/GestionInventarios) |
+| **📋 CRUD de Pedidos** | Gestión de pedidos con JWT, roles, FluentValidation y Serilog | ASP.NET Core 8, EF Core, React 18 + Vite | 100 | [![CI](https://github.com/joss30sg/Crud-de-Pedidos/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Crud-de-Pedidos/actions/workflows/ci.yml) | [Ver →](https://github.com/joss30sg/Crud-de-Pedidos) |
+| **✅ API Gestión Tareas** | API REST full-stack con casos límite, rate limiting y health checks | .NET 8, EF Core, React Native Web + Vite, Docker | 102 | [![CI](https://github.com/joss30sg/ApiGestionTarea/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/joss30sg/ApiGestionTarea/actions/workflows/ci-cd.yml) | [Ver →](https://github.com/joss30sg/ApiGestionTarea) |
+| **📦 CRUD Inventario** | CRUD MVC con procedimientos almacenados, FluentValidation y Serilog | ASP.NET Core 8 MVC, EF Core, SQL Server, Bootstrap | 37 | [![CI](https://github.com/joss30sg/Crud-Inventario/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Crud-Inventario/actions/workflows/ci.yml) | [Ver →](https://github.com/joss30sg/Crud-Inventario) |
+
+Todos los proyectos compilan y pasan sus pruebas en GitHub Actions en cada cambio.
+
+---
+
+## 🧩 Prácticas Comprobables
+
+Todo lo de esta tabla se puede verificar en el código y en el CI de cada repositorio.
+
+| Práctica | Dónde se ve |
+|---|---|
+| 🧪 **590+ pruebas automatizadas** | JUnit 5 y Reactor Test (165), xUnit, Vitest y Jest en los 6 proyectos |
+| ⚙️ **CI en cada cambio** | GitHub Actions en los 6 repositorios: compila y ejecuta todas las pruebas |
+| 🏗️ **Arquitectura limpia** | Capas Domain, Application, Infrastructure y API en 4 proyectos .NET · pruebas de arquitectura en CRUD Inventario |
+| 🔀 **CQRS y programación reactiva** | MediatR en Carrito de Compras · WebFlux y R2DBC en Productos de Aseguradoras |
+| 🔐 **Seguridad** | JWT y roles en las APIs · BCrypt · rate limiting · ninguna credencial en el código (user-secrets y `.env`) |
+| ☁️ **Despliegue en la nube** | Productos de Aseguradoras en Azure Container Apps, con la imagen publicada en GHCR |
+| 📏 **Calidad medida** | Cobertura mínima del 70% exigida por JaCoCo en el build de Java |
 
 ---
 
@@ -272,9 +290,14 @@ Pegar la URL de la API directamente en el navegador devuelve `401`, porque así 
 >
 > Legibilidad > Inteligencia · Simplicidad > Complejidad · Probado > No probado · Documentado > Adivinado
 
-### 🌱 Aprendiendo Actualmente
+### 🗺️ Próximos Pasos
 
-Microservicios con Kubernetes · Domain-Driven Design · Azure y AWS · OAuth2 avanzado · Caching y rendimiento
+| Objetivo | Cómo lo aplicaré |
+|---|---|
+| Microservicios que se comunican | Separar Productos de Aseguradoras en servicios (productos, cotizaciones, notificaciones) unidos por mensajería |
+| Base de datos real en pruebas | PostgreSQL con pruebas de integración en Testcontainers |
+| Observabilidad | Trazas y métricas con OpenTelemetry |
+| Infraestructura como código | Despliegue en Azure con Bicep desde GitHub Actions |
 
 ---
 
@@ -285,7 +308,7 @@ Microservicios con Kubernetes · Domain-Driven Design · Azure y AWS · OAuth2 a
 | Plataforma | Link |
 |-----------|------|
 | **Email** | ***REMOVED*** |
-| **LinkedIn** | [joseph-sagastegui-garcía](https://www.linkedin.com/in/joseph-sagastegui-garc%C3%ADa-95737869) |
+| **LinkedIn** | [joseph-sagastegui-g](https://www.linkedin.com/in/joseph-sagastegui-g) |
 
 </div>
 
@@ -296,6 +319,9 @@ Microservicios con Kubernetes · Domain-Driven Design · Azure y AWS · OAuth2 a
 
 | Fecha | Cambio | Tipo |
 |-------|--------|------|
+| Dic 2026 | Sección de prácticas comprobables, pruebas por proyecto y próximos pasos | ✨ feat |
+| Dic 2026 | Otros proyectos: CI en todos, dependencias actualizadas y tecnologías corregidas | 🔧 fix |
+| Dic 2026 | Enlace de LinkedIn actualizado | 🔧 fix |
 | Dic 2026 | GitHub Stats con servicios activos (los anteriores dejaron de funcionar) | 🔧 fix |
 | Dic 2026 | Portafolio reorganizado: guías desplegables y opción para desplegar en Azure con tu `.env` | ✨ feat |
 | Dic 2026 | Guía para probar el proyecto de aseguradoras en local con tu propio `.env` | 📝 docs |
