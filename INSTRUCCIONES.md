@@ -203,6 +203,7 @@ actual en segundos) y haz push.
 - Imagen Docker: ghcr.io/joss30sg/crud-con-java-17-productos:1.0.0
 - Carrito de Compras: https://github.com/joss30sg/APiCarritoDeCompras
 - Gestión de Inventarios: https://github.com/joss30sg/GestionInventarios
+- Demo Gestión de Inventarios (Render): https://inventarios-web.onrender.com · API: https://inventarios-api-a4pa.onrender.com
 - CRUD de Pedidos: https://github.com/joss30sg/Crud-de-Pedidos
 - API Gestión Tareas: https://github.com/joss30sg/ApiGestionTarea
 - CRUD Inventario: https://github.com/joss30sg/Crud-Inventario

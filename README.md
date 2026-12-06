@@ -232,12 +232,13 @@ Pegar la URL de la API directamente en el navegador devuelve `401`, porque así 
 | Proyecto | Qué hace | Tecnologías | Pruebas | CI | Link |
 |----------|----------|-------------|---------|----|------|
 | **🛒 Carrito de Compras** | E-commerce full-stack con login JWT, CQRS y pruebas | ASP.NET Core 9, MediatR, Angular 21, xUnit, Vitest | 105 | [![CI](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml) | [Ver →](https://github.com/joss30sg/APiCarritoDeCompras) |
-| **🏭 Gestión de Inventarios** | Sistema con JWT, roles, reportes PDF, Docker y OWASP | .NET 8, EF Core, React 18 + Vite, SQL Server, Docker | 82 | [![CI](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml) | [Ver →](https://github.com/joss30sg/GestionInventarios) |
+| **🏭 Gestión de Inventarios** | Sesión segura (JWT en memoria + refresh token en cookie httpOnly), kardex, ajuste de stock con control de concurrencia (409), autocompletado, reportes PDF y OWASP | .NET 8, EF Core, React 18 + Vite, SQL Server/PostgreSQL, SignalR, Docker | 139 | [![CI](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml) | [Ver →](https://github.com/joss30sg/GestionInventarios) · [Demo](https://inventarios-web.onrender.com) · [API](https://inventarios-api-a4pa.onrender.com) |
 | **📋 CRUD de Pedidos** | Gestión de pedidos con JWT, roles, FluentValidation y Serilog | ASP.NET Core 8, EF Core, React 18 + Vite | 100 | [![CI](https://github.com/joss30sg/Crud-de-Pedidos/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Crud-de-Pedidos/actions/workflows/ci.yml) | [Ver →](https://github.com/joss30sg/Crud-de-Pedidos) |
 | **✅ API Gestión Tareas** | API REST full-stack con casos límite, rate limiting y health checks | .NET 8, EF Core, React Native Web + Vite, Docker | 102 | [![CI](https://github.com/joss30sg/ApiGestionTarea/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/joss30sg/ApiGestionTarea/actions/workflows/ci-cd.yml) | [Ver →](https://github.com/joss30sg/ApiGestionTarea) |
 | **📦 CRUD Inventario** | CRUD MVC con procedimientos almacenados, FluentValidation y Serilog | ASP.NET Core 8 MVC, EF Core, SQL Server, Bootstrap | 37 | [![CI](https://github.com/joss30sg/Crud-Inventario/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Crud-Inventario/actions/workflows/ci.yml) | [Ver →](https://github.com/joss30sg/Crud-Inventario) |
 
 Todos los proyectos compilan y pasan sus pruebas en GitHub Actions en cada cambio.
+Gestión de Inventarios tiene una demo en Render (plan gratuito): la primera carga puede tardar unos 50 segundos y los datos se reinician periódicamente.
 
 ---
 
@@ -247,12 +248,13 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Práctica | Dónde se ve |
 |---|---|
-| 🧪 **590+ pruebas automatizadas** | JUnit 5 y Reactor Test (165), xUnit, Vitest y Jest en los 6 proyectos |
+| 🧪 **640+ pruebas automatizadas** | JUnit 5 y Reactor Test (165), xUnit, Vitest y Jest en los 6 proyectos · pruebas de integración de la API completa con `WebApplicationFactory` en Gestión de Inventarios |
 | ⚙️ **CI en cada cambio** | GitHub Actions en los 6 repositorios: compila y ejecuta todas las pruebas |
 | 🏗️ **Arquitectura limpia** | Capas Domain, Application, Infrastructure y API en 4 proyectos .NET · pruebas de arquitectura en CRUD Inventario |
 | 🔀 **CQRS y programación reactiva** | MediatR en Carrito de Compras · WebFlux y R2DBC en Productos de Aseguradoras |
-| 🔐 **Seguridad** | JWT y roles en las APIs · BCrypt · rate limiting · ninguna credencial en el código (user-secrets y `.env`) |
-| ☁️ **Despliegue en la nube** | Productos de Aseguradoras en Azure Container Apps, con la imagen publicada en GHCR |
+| 🔐 **Seguridad** | JWT y roles en las APIs · BCrypt · rate limiting · ninguna credencial en el código (user-secrets y `.env`) · en Gestión de Inventarios: token de acceso en memoria y refresh token en cookie `httpOnly` con rotación y detección de reutilización |
+| ☁️ **Despliegue en la nube** | Productos de Aseguradoras en Azure Container Apps, con la imagen publicada en GHCR · Gestión de Inventarios en Render (backend en Docker y frontend estático, definidos en `render.yaml`) |
+| 🧮 **Integridad de datos** | Control de concurrencia optimista (409 Conflict), una sola fuente de verdad del stock, migraciones de EF Core y kardex auditado en Gestión de Inventarios |
 | 📏 **Calidad medida** | Cobertura mínima del 70% exigida por JaCoCo en el build de Java |
 
 ---
@@ -319,6 +321,10 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Fecha | Cambio | Tipo |
 |-------|--------|------|
+| Dic 2026 | Prácticas comprobables: sesión con refresh token, integridad de datos y pruebas de integración | 📝 docs |
+| Dic 2026 | Gestión de Inventarios: sesión con cookie httpOnly, kardex, control de concurrencia y pruebas de integración (139 pruebas) | ✨ feat |
+| Dic 2026 | Gestión de Inventarios: búsqueda con autocompletado y ajuste de stock (105 pruebas) | ✨ feat |
+| Dic 2026 | Demo en vivo de Gestión de Inventarios en Render | ✨ feat |
 | Dic 2026 | Sección de prácticas comprobables, pruebas por proyecto y próximos pasos | ✨ feat |
 | Dic 2026 | Otros proyectos: CI en todos, dependencias actualizadas y tecnologías corregidas | 🔧 fix |
 | Dic 2026 | Enlace de LinkedIn actualizado | 🔧 fix |
