@@ -22,12 +22,13 @@ Guía para mantener el portafolio y la demo en Azure. El portafolio es el `READM
 |---|---|
 | **Sobre Mí** | Presentación corta y enfoque |
 | **Tecnologías** | Badges agrupados por área (.NET, Java, bases de datos, frontend, DevOps) |
+| **Demos en Vivo** | Tabla con la demo (Azure y Render) y el repositorio de cada proyecto: es el único lugar con los enlaces de Render |
 | **Proyecto Destacado** | Tarjeta de Productos de Aseguradoras: botones, resumen y 3 formas de probarlo (A, B, C) en secciones desplegables |
 | **Otros Proyectos** | Tabla con los demás repositorios, su número de pruebas y el estado de su CI |
 | **Prácticas Comprobables** | Resumen de pruebas, CI, arquitectura, seguridad y despliegue, con dónde verificarlo |
 | **GitHub Stats** | Estadísticas, lenguajes, racha y gráfico de actividad |
 | **Cómo Trabajo** | Especialidades, filosofía y próximos pasos |
-| **Contacto** | GitHub, email y LinkedIn, y el historial de cambios (desplegable) |
+| **Contacto** | LinkedIn (el correo no se publica) y el historial de cambios (desplegable) |
 
 ---
 
@@ -61,7 +62,7 @@ Solo deben aparecer valores de ejemplo (`<...>`) o textos de la guía.
 **Proyecto normal:** agrega una fila en **"📂 Otros Proyectos"**:
 
 ```markdown
-| **🔧 Nombre** | Qué hace, en una línea | Tecnologías | Nº de pruebas | [![CI](https://github.com/joss30sg/repositorio/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/repositorio/actions/workflows/ci.yml) | [Ver →](https://github.com/joss30sg/repositorio) |
+| **🔧 Nombre** | Qué hace, en una línea | Tecnologías | Nº de pruebas | [![CI](https://github.com/joss30sg/repositorio/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/repositorio/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/repositorio) |
 ```
 
 **Proyecto con demo en vivo:** copia la tarjeta de **"⭐ Proyecto Destacado"** y cambia el título, los
@@ -203,7 +204,7 @@ actual en segundos) y haz push.
 - Imagen Docker: ghcr.io/joss30sg/crud-con-java-17-productos:1.0.0
 - Carrito de Compras: https://github.com/joss30sg/APiCarritoDeCompras
 - Gestión de Inventarios: https://github.com/joss30sg/GestionInventarios
-- Demo Gestión de Inventarios (Render): https://inventarios-web.onrender.com · API: https://inventarios-api-a4pa.onrender.com
+- Demo Gestión de Inventarios (Render): https://inventarios-web.onrender.com/login · API (Swagger): https://inventarios-api-a4pa.onrender.com/index.html
 - CRUD de Pedidos: https://github.com/joss30sg/Crud-de-Pedidos
 - API Gestión Tareas: https://github.com/joss30sg/ApiGestionTarea
 - CRUD Inventario: https://github.com/joss30sg/Crud-Inventario
