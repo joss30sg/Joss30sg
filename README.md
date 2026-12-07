@@ -4,9 +4,8 @@
 
 **Desarrollador Full-Stack** · .NET (ASP.NET Core) y Java (Spring Boot) · Angular y React · Microservicios en Azure
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseph-sagastegui-g)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josephsagastegui/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github)](https://github.com/joss30sg)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:***REMOVED***)
 
 *Creo soluciones escalables, probadas y fáciles de mantener.*
 
@@ -23,6 +22,7 @@ y despliegue con **Docker** y la nube (**Azure**, **AWS**). Me enfoco en:
 - 🧪 **Pruebas:** unitarias y de integración, con cobertura medida
 - 🔐 **Seguridad:** JWT, OAuth2, CORS y buenas prácticas OWASP
 - 📚 **Documentación:** README claros, Swagger y colecciones de Postman
+- 🔄 **CI/CD en banca:** migración de aplicaciones .NET, Java y React a flujos con Git, Bitbucket y pipelines de CI/CD, resolviendo incidencias de compilación, configuración y despliegue
 
 ---
 
@@ -35,6 +35,23 @@ y despliegue con **Docker** y la nube (**Azure**, **AWS**). Me enfoco en:
 | **Bases de datos** | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white) ![H2](https://img.shields.io/badge/H2%20%2F%20R2DBC-09476B?style=flat) |
 | **Frontend** | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat&logo=reactivex&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) |
 | **DevOps y nube** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazon-aws&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white) |
+
+---
+
+## 🌐 Demos en Vivo
+
+Puedes probar estos proyectos desde el navegador, sin instalar nada:
+
+| Proyecto | Demo | Repositorio | Qué ver |
+|---|---|---|---|
+| 🛡️ Productos de Aseguradoras | ⚙️ [Backend Swagger en Azure](https://product-service.bravesmoke-0e1e50b8.eastus.azurecontainerapps.io/swagger-ui/index.html) | [Crud-con-Java-17-Productos](https://github.com/joss30sg/Crud-con-Java-17-Productos) | Documentación de la API reactiva con Java 17 |
+| 🏭 Gestión de Inventarios | 🖥️ [Frontend web](https://inventarios-web.onrender.com/login)<br/>⚙️ [Backend API (Swagger)](https://inventarios-api-a4pa.onrender.com/index.html) | [GestionInventarios](https://github.com/joss30sg/GestionInventarios) | Aplicación completa: búsqueda con autocompletado, ajuste de stock e historial de movimientos |
+
+> ⏱️ Usan planes gratuitos: la primera carga puede tardar entre 30 y 50 segundos mientras el servicio despierta.
+>
+> 🔑 Las credenciales de las demos son privadas: para probar con tu propio usuario, ejecuta el proyecto en tu máquina siguiendo el README de su repositorio.
+>
+> 🧪 La API de Gestión de Inventarios se puede probar sin instalar nada: en su Swagger ejecuta `GET /api/Auth/demo-token`, copia el `token` y pégalo en **Authorize** (acceso de solo consulta).
 
 ---
 
@@ -229,16 +246,15 @@ Pegar la URL de la API directamente en el navegador devuelve `401`, porque así 
 
 ## 📂 Otros Proyectos
 
-| Proyecto | Qué hace | Tecnologías | Pruebas | CI | Link |
+| Proyecto | Qué hace | Tecnologías | Pruebas | CI | Enlaces |
 |----------|----------|-------------|---------|----|------|
-| **🛒 Carrito de Compras** | E-commerce full-stack con login JWT, CQRS y pruebas | ASP.NET Core 9, MediatR, Angular 21, xUnit, Vitest | 105 | [![CI](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml) | [Ver →](https://github.com/joss30sg/APiCarritoDeCompras) |
-| **🏭 Gestión de Inventarios** | Sesión segura (JWT en memoria + refresh token en cookie httpOnly), kardex, ajuste de stock con control de concurrencia (409), autocompletado, reportes PDF y OWASP | .NET 8, EF Core, React 18 + Vite, SQL Server/PostgreSQL, SignalR, Docker | 139 | [![CI](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml) | [Ver →](https://github.com/joss30sg/GestionInventarios) · [Demo](https://inventarios-web.onrender.com) · [API](https://inventarios-api-a4pa.onrender.com) |
-| **📋 CRUD de Pedidos** | Gestión de pedidos con JWT, roles, FluentValidation y Serilog | ASP.NET Core 8, EF Core, React 18 + Vite | 100 | [![CI](https://github.com/joss30sg/Crud-de-Pedidos/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Crud-de-Pedidos/actions/workflows/ci.yml) | [Ver →](https://github.com/joss30sg/Crud-de-Pedidos) |
-| **✅ API Gestión Tareas** | API REST full-stack con casos límite, rate limiting y health checks | .NET 8, EF Core, React Native Web + Vite, Docker | 102 | [![CI](https://github.com/joss30sg/ApiGestionTarea/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/joss30sg/ApiGestionTarea/actions/workflows/ci-cd.yml) | [Ver →](https://github.com/joss30sg/ApiGestionTarea) |
-| **📦 CRUD Inventario** | CRUD MVC con procedimientos almacenados, FluentValidation y Serilog | ASP.NET Core 8 MVC, EF Core, SQL Server, Bootstrap | 37 | [![CI](https://github.com/joss30sg/Crud-Inventario/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Crud-Inventario/actions/workflows/ci.yml) | [Ver →](https://github.com/joss30sg/Crud-Inventario) |
+| **🛒 Carrito de Compras** | E-commerce full-stack con login JWT, CQRS y pruebas | ASP.NET Core 9, MediatR, Angular 21, xUnit, Vitest | 105 | [![CI](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/APiCarritoDeCompras) |
+| **🏭 Gestión de Inventarios** | Sesión segura con refresh token, kardex, ajuste de stock con control de concurrencia y reportes PDF | .NET 8, EF Core, React 18, SignalR, Docker | 141 | [![CI](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/GestionInventarios) |
+| **📋 CRUD de Pedidos** | Gestión de pedidos con JWT, roles, FluentValidation y Serilog; se prueba con SQL Server o en memoria | ASP.NET Core 8, EF Core, SQL Server, React 18 + Vite | 100 | [![CI](https://github.com/joss30sg/Crud-de-Pedidos/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Crud-de-Pedidos/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/Crud-de-Pedidos) |
+| **✅ API Gestión Tareas** | API REST full-stack con casos límite, rate limiting y health checks | .NET 8, EF Core, React Native Web + Vite, Docker | 102 | [![CI](https://github.com/joss30sg/ApiGestionTarea/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/joss30sg/ApiGestionTarea/actions/workflows/ci-cd.yml) | [📂 Repositorio](https://github.com/joss30sg/ApiGestionTarea) |
+| **📦 CRUD Inventario** | CRUD MVC con procedimientos almacenados, búsqueda dinámica (AJAX), FluentValidation y Serilog | ASP.NET Core 8 MVC, EF Core, SQL Server, Bootstrap | 45 | [![CI](https://github.com/joss30sg/Crud-Inventario/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Crud-Inventario/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/Crud-Inventario) |
 
 Todos los proyectos compilan y pasan sus pruebas en GitHub Actions en cada cambio.
-Gestión de Inventarios tiene una demo en Render (plan gratuito): la primera carga puede tardar unos 50 segundos y los datos se reinician periódicamente.
 
 ---
 
@@ -248,7 +264,7 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Práctica | Dónde se ve |
 |---|---|
-| 🧪 **640+ pruebas automatizadas** | JUnit 5 y Reactor Test (165), xUnit, Vitest y Jest en los 6 proyectos · pruebas de integración de la API completa con `WebApplicationFactory` en Gestión de Inventarios |
+| 🧪 **650+ pruebas automatizadas** | JUnit 5 y Reactor Test (165), xUnit, Vitest y Jest en los 6 proyectos · pruebas de integración de la API completa con `WebApplicationFactory` en Gestión de Inventarios |
 | ⚙️ **CI en cada cambio** | GitHub Actions en los 6 repositorios: compila y ejecuta todas las pruebas |
 | 🏗️ **Arquitectura limpia** | Capas Domain, Application, Infrastructure y API en 4 proyectos .NET · pruebas de arquitectura en CRUD Inventario |
 | 🔀 **CQRS y programación reactiva** | MediatR en Carrito de Compras · WebFlux y R2DBC en Productos de Aseguradoras |
@@ -309,8 +325,7 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Plataforma | Link |
 |-----------|------|
-| **Email** | ***REMOVED*** |
-| **LinkedIn** | [joseph-sagastegui-g](https://www.linkedin.com/in/joseph-sagastegui-g) |
+| **LinkedIn** | [Joseph Sagastegui García](https://www.linkedin.com/in/josephsagastegui/) |
 
 </div>
 
@@ -321,6 +336,12 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Fecha | Cambio | Tipo |
 |-------|--------|------|
+| Dic 2026 | Contacto por LinkedIn, sin correo público; acceso a las demos con una sola instrucción | 🔧 fix |
+| Dic 2026 | Demos en vivo: frontend y backend identificados y cómo pedir acceso | 📝 docs |
+| Dic 2026 | Enlaces de demo y API en un solo lugar (Demos en vivo) | 🔧 fix |
+| Dic 2026 | Otros proyectos: enlace "Repositorio" explícito en cada fila | 🔧 fix |
+| Dic 2026 | Demos en vivo: enlace al repositorio de cada proyecto | ✨ feat |
+| Dic 2026 | Sección "Demos en vivo" con los enlaces de Azure y Render a la vista | ✨ feat |
 | Dic 2026 | Prácticas comprobables: sesión con refresh token, integridad de datos y pruebas de integración | 📝 docs |
 | Dic 2026 | Gestión de Inventarios: sesión con cookie httpOnly, kardex, control de concurrencia y pruebas de integración (139 pruebas) | ✨ feat |
 | Dic 2026 | Gestión de Inventarios: búsqueda con autocompletado y ajuste de stock (105 pruebas) | ✨ feat |
