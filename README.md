@@ -30,7 +30,7 @@ y despliegue con **Docker** y la nube (**Azure**, **AWS**). Me enfoco en:
 
 | Área | Herramientas |
 |---|---|
-| **Backend .NET** | ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white) ![Entity Framework](https://img.shields.io/badge/Entity%20Framework-512BD4?style=flat&logo=dotnet&logoColor=white) ![Dapper](https://img.shields.io/badge/Dapper-512BD4?style=flat&logo=dotnet&logoColor=white) ![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat) |
+| **Backend .NET** | ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white) ![Entity Framework](https://img.shields.io/badge/Entity%20Framework-512BD4?style=flat&logo=dotnet&logoColor=white) ![Dapper](https://img.shields.io/badge/Dapper-512BD4?style=flat&logo=dotnet&logoColor=white) ![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat) ![Coverlet](https://img.shields.io/badge/Coverlet-512BD4?style=flat) |
 | **Backend Java** | ![Java](https://img.shields.io/badge/Java%2017-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white) ![Spring WebFlux](https://img.shields.io/badge/Spring%20WebFlux-6DB33F?style=flat&logo=spring&logoColor=white) ![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=flat&logo=junit5&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white) |
 | **Bases de datos** | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white) ![H2](https://img.shields.io/badge/H2%20%2F%20R2DBC-09476B?style=flat) |
 | **Frontend** | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat&logo=reactivex&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) |
@@ -271,7 +271,7 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 | 🔐 **Seguridad** | JWT y roles en las APIs · BCrypt · rate limiting · ninguna credencial en el código (user-secrets y `.env`) · en Gestión de Inventarios: token de acceso en memoria y refresh token en cookie `httpOnly` con rotación y detección de reutilización |
 | ☁️ **Despliegue en la nube** | Productos de Aseguradoras en Azure Container Apps, con la imagen publicada en GHCR · Gestión de Inventarios en Render (backend en Docker y frontend estático, definidos en `render.yaml`) |
 | 🧮 **Integridad de datos** | Control de concurrencia optimista (409 Conflict), una sola fuente de verdad del stock, migraciones de EF Core y kardex auditado en Gestión de Inventarios |
-| 📏 **Calidad medida** | Cobertura mínima del 70% exigida por JaCoCo en el build de Java |
+| 📏 **Calidad medida** | Cobertura mínima del 70% de líneas exigida en el CI de los 6 proyectos: JaCoCo en Java y Coverlet en los 5 proyectos .NET (el build falla si baja) |
 
 ---
 
@@ -336,6 +336,7 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Fecha | Cambio | Tipo |
 |-------|--------|------|
+| Dic 2026 | Cobertura mínima del 70% exigida con Coverlet en el CI de los 5 proyectos .NET | ✨ feat |
 | Dic 2026 | Contacto por LinkedIn, sin correo público; acceso a las demos con una sola instrucción | 🔧 fix |
 | Dic 2026 | Demos en vivo: frontend y backend identificados y cómo pedir acceso | 📝 docs |
 | Dic 2026 | Enlaces de demo y API en un solo lugar (Demos en vivo) | 🔧 fix |
