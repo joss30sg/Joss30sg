@@ -19,7 +19,7 @@ Desarrollo aplicaciones de punta a punta: APIs en **.NET** y **Java**, interface
 y despliegue con **Docker** y la nube (**Azure**, **AWS**). Me enfoco en:
 
 - 🏗️ **Arquitectura limpia:** SOLID, patrones de diseño y DDD
-- 🧪 **Pruebas:** unitarias y de integración, con cobertura medida
+- 🧪 **Pruebas:** unitarias y de integración, con cobertura mínima del 70% exigida en el CI
 - 🔐 **Seguridad:** JWT, OAuth2, CORS y buenas prácticas OWASP
 - 📚 **Documentación:** README claros, Swagger y colecciones de Postman
 - 🔄 **CI/CD en banca:** migración de aplicaciones .NET, Java y React a flujos con Git, Bitbucket y pipelines de CI/CD, resolviendo incidencias de compilación, configuración y despliegue
@@ -248,11 +248,11 @@ Pegar la URL de la API directamente en el navegador devuelve `401`, porque así 
 
 | Proyecto | Qué hace | Tecnologías | Pruebas | CI | Enlaces |
 |----------|----------|-------------|---------|----|------|
-| **🛒 Carrito de Compras** | E-commerce full-stack con login JWT, CQRS y pruebas | ASP.NET Core 9, MediatR, Angular 21, xUnit, Vitest | 105 | [![CI](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/APiCarritoDeCompras) |
-| **🏭 Gestión de Inventarios** | Sesión segura con refresh token, kardex, ajuste de stock con control de concurrencia y reportes PDF | .NET 8, EF Core, React 18, SignalR, Docker | 141 | [![CI](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/GestionInventarios) |
-| **📋 CRUD de Pedidos** | Gestión de pedidos con JWT, roles, FluentValidation y Serilog; se prueba con SQL Server o en memoria | ASP.NET Core 8, EF Core, SQL Server, React 18 + Vite | 100 | [![CI](https://github.com/joss30sg/Crud-de-Pedidos/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Crud-de-Pedidos/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/Crud-de-Pedidos) |
+| **🛒 Carrito de Compras** | E-commerce full-stack con login JWT, CQRS y pruebas | ASP.NET Core 9, MediatR, Angular 21, xUnit, Vitest | 106 | [![CI](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/APiCarritoDeCompras) |
+| **🏭 Gestión de Inventarios** | Sesión segura con refresh token, kardex, ajuste de stock con control de concurrencia y reportes PDF | .NET 8, EF Core, React 18, SignalR, Docker | 152 | [![CI](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/GestionInventarios) |
+| **📋 CRUD de Pedidos** | Gestión de pedidos con JWT, roles, FluentValidation y Serilog; se prueba con SQL Server o en memoria | ASP.NET Core 8, EF Core, SQL Server, React 18 + Vite | 128 | [![CI](https://github.com/joss30sg/Crud-de-Pedidos/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Crud-de-Pedidos/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/Crud-de-Pedidos) |
 | **✅ API Gestión Tareas** | API REST full-stack con casos límite, rate limiting y health checks | .NET 8, EF Core, React Native Web + Vite, Docker | 102 | [![CI](https://github.com/joss30sg/ApiGestionTarea/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/joss30sg/ApiGestionTarea/actions/workflows/ci-cd.yml) | [📂 Repositorio](https://github.com/joss30sg/ApiGestionTarea) |
-| **📦 CRUD Inventario** | CRUD MVC con procedimientos almacenados, búsqueda dinámica (AJAX), FluentValidation y Serilog | ASP.NET Core 8 MVC, EF Core, SQL Server, Bootstrap | 45 | [![CI](https://github.com/joss30sg/Crud-Inventario/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Crud-Inventario/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/Crud-Inventario) |
+| **📦 CRUD Inventario** | CRUD MVC con procedimientos almacenados, búsqueda dinámica (AJAX), FluentValidation y Serilog | ASP.NET Core 8 MVC, EF Core, SQL Server, Bootstrap | 75 | [![CI](https://github.com/joss30sg/Crud-Inventario/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Crud-Inventario/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/Crud-Inventario) |
 
 Todos los proyectos compilan y pasan sus pruebas en GitHub Actions en cada cambio.
 
@@ -264,13 +264,13 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Práctica | Dónde se ve |
 |---|---|
-| 🧪 **650+ pruebas automatizadas** | JUnit 5 y Reactor Test (165), xUnit, Vitest y Jest en los 6 proyectos · pruebas de integración de la API completa con `WebApplicationFactory` en Gestión de Inventarios |
+| 🧪 **720+ pruebas automatizadas** | JUnit 5 y Reactor Test (165), xUnit, Vitest y Jest en los 6 proyectos · pruebas de integración de la API completa con `WebApplicationFactory` en Gestión de Inventarios |
 | ⚙️ **CI en cada cambio** | GitHub Actions en los 6 repositorios: compila y ejecuta todas las pruebas |
 | 🏗️ **Arquitectura limpia** | Capas Domain, Application, Infrastructure y API en 4 proyectos .NET · pruebas de arquitectura en CRUD Inventario |
 | 🔀 **CQRS y programación reactiva** | MediatR en Carrito de Compras · WebFlux y R2DBC en Productos de Aseguradoras |
 | 🔐 **Seguridad** | JWT y roles en las APIs · BCrypt · rate limiting · ninguna credencial en el código (user-secrets y `.env`) · en Gestión de Inventarios: token de acceso en memoria y refresh token en cookie `httpOnly` con rotación y detección de reutilización |
 | ☁️ **Despliegue en la nube** | Productos de Aseguradoras en Azure Container Apps, con la imagen publicada en GHCR · Gestión de Inventarios en Render (backend en Docker y frontend estático, definidos en `render.yaml`) |
-| 🧮 **Integridad de datos** | Control de concurrencia optimista (409 Conflict), una sola fuente de verdad del stock, migraciones de EF Core y kardex auditado en Gestión de Inventarios |
+| 🧮 **Integridad de datos** | Control de concurrencia optimista (409 Conflict), una sola fuente de verdad del stock, salidas que no pueden dejar el stock en negativo, migraciones de EF Core y kardex auditado en Gestión de Inventarios |
 | 📏 **Calidad medida** | Cobertura mínima del 70% de líneas exigida en el CI de los 6 proyectos: JaCoCo en Java y Coverlet en los 5 proyectos .NET (el build falla si baja) |
 
 ---
@@ -336,6 +336,7 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Fecha | Cambio | Tipo |
 |-------|--------|------|
+| Dic 2026 | Más pruebas en Gestión de Inventarios, CRUD de Pedidos y CRUD Inventario (720+ en total) y rechazo de salidas sin stock | ✨ feat |
 | Dic 2026 | Cobertura mínima del 70% exigida con Coverlet en el CI de los 5 proyectos .NET | ✨ feat |
 | Dic 2026 | Contacto por LinkedIn, sin correo público; acceso a las demos con una sola instrucción | 🔧 fix |
 | Dic 2026 | Demos en vivo: frontend y backend identificados y cómo pedir acceso | 📝 docs |
