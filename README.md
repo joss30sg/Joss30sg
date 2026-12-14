@@ -31,7 +31,7 @@ y despliegue con **Docker** y la nube (**Azure**, **AWS**). Me enfoco en:
 | Área | Herramientas |
 |---|---|
 | **Backend .NET** | ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white) ![Entity Framework](https://img.shields.io/badge/Entity%20Framework-512BD4?style=flat&logo=dotnet&logoColor=white) ![Dapper](https://img.shields.io/badge/Dapper-512BD4?style=flat&logo=dotnet&logoColor=white) ![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat) ![Coverlet](https://img.shields.io/badge/Coverlet-512BD4?style=flat) |
-| **Backend Java** | ![Java](https://img.shields.io/badge/Java%2017-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white) ![Spring WebFlux](https://img.shields.io/badge/Spring%20WebFlux-6DB33F?style=flat&logo=spring&logoColor=white) ![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=flat&logo=junit5&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white) |
+| **Backend Java** | ![Java](https://img.shields.io/badge/Java%2017-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white) ![Spring WebFlux](https://img.shields.io/badge/Spring%20WebFlux-6DB33F?style=flat&logo=spring&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white) ![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=flat&logo=junit5&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white) |
 | **Bases de datos** | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white) ![H2](https://img.shields.io/badge/H2%20%2F%20R2DBC-09476B?style=flat) |
 | **Frontend** | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat&logo=reactivex&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) |
 | **DevOps y nube** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazon-aws&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white) |
@@ -248,6 +248,7 @@ Pegar la URL de la API directamente en el navegador devuelve `401`, porque así 
 
 | Proyecto | Qué hace | Tecnologías | Pruebas | CI | Enlaces |
 |----------|----------|-------------|---------|----|------|
+| **🏪 Tienda con Kafka** | Dos microservicios por eventos: productos publica cada cambio con outbox transaccional y cotizaciones mantiene un catálogo local idempotente, con dead letter topic | Java 17, Spring Boot 3.5, WebFlux, R2DBC, Apache Kafka, Docker | 200 | [![CI](https://github.com/joss30sg/Tienda-Kafka-Java/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Tienda-Kafka-Java/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/Tienda-Kafka-Java) |
 | **🛒 Carrito de Compras** | E-commerce full-stack con login JWT, CQRS y pruebas | ASP.NET Core 9, MediatR, Angular 21, xUnit, Vitest | 106 | [![CI](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/APiCarritoDeCompras) |
 | **🏭 Gestión de Inventarios** | Sesión segura con refresh token, kardex, ajuste de stock con control de concurrencia y reportes PDF | .NET 8, EF Core, React 18, SignalR, Docker | 152 | [![CI](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/GestionInventarios) |
 | **📋 CRUD de Pedidos** | Gestión de pedidos con JWT, roles, FluentValidation y Serilog; se prueba con SQL Server o en memoria | ASP.NET Core 8, EF Core, SQL Server, React 18 + Vite | 128 | [![CI](https://github.com/joss30sg/Crud-de-Pedidos/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Crud-de-Pedidos/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/Crud-de-Pedidos) |
@@ -264,14 +265,15 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Práctica | Dónde se ve |
 |---|---|
-| 🧪 **720+ pruebas automatizadas** | JUnit 5 y Reactor Test (165), xUnit, Vitest y Jest en los 6 proyectos · pruebas de integración de la API completa con `WebApplicationFactory` en Gestión de Inventarios |
-| ⚙️ **CI en cada cambio** | GitHub Actions en los 6 repositorios: compila y ejecuta todas las pruebas |
+| 🧪 **920+ pruebas automatizadas** | JUnit 5 y Reactor Test (165 en Productos de Aseguradoras y 200 en Tienda con Kafka, con Kafka embebido), xUnit, Vitest y Jest en los 7 proyectos · pruebas de integración de la API completa con `WebApplicationFactory` en Gestión de Inventarios |
+| ⚙️ **CI en cada cambio** | GitHub Actions en los 7 repositorios: compila y ejecuta todas las pruebas |
 | 🏗️ **Arquitectura limpia** | Capas Domain, Application, Infrastructure y API en 4 proyectos .NET · pruebas de arquitectura en CRUD Inventario |
-| 🔀 **CQRS y programación reactiva** | MediatR en Carrito de Compras · WebFlux y R2DBC en Productos de Aseguradoras |
+| 🔀 **CQRS y programación reactiva** | MediatR en Carrito de Compras · WebFlux y R2DBC en Productos de Aseguradoras y Tienda con Kafka |
+| 📨 **Mensajería con eventos** | Apache Kafka en Tienda con Kafka: outbox transaccional, consumidor idempotente por versión, orden por clave y dead letter topic |
 | 🔐 **Seguridad** | JWT y roles en las APIs · BCrypt · rate limiting · ninguna credencial en el código (user-secrets y `.env`) · en Gestión de Inventarios: token de acceso en memoria y refresh token en cookie `httpOnly` con rotación y detección de reutilización |
 | ☁️ **Despliegue en la nube** | Productos de Aseguradoras en Azure Container Apps, con la imagen publicada en GHCR · Gestión de Inventarios en Render (backend en Docker y frontend estático, definidos en `render.yaml`) |
 | 🧮 **Integridad de datos** | Control de concurrencia optimista (409 Conflict), una sola fuente de verdad del stock, salidas que no pueden dejar el stock en negativo, migraciones de EF Core y kardex auditado en Gestión de Inventarios |
-| 📏 **Calidad medida** | Cobertura mínima del 70% de líneas exigida en el CI de los 6 proyectos: JaCoCo en Java y Coverlet en los 5 proyectos .NET (el build falla si baja) |
+| 📏 **Calidad medida** | Cobertura mínima del 70% de líneas exigida en el CI de los 7 proyectos: JaCoCo en los 2 proyectos Java y Coverlet en los 5 proyectos .NET (el build falla si baja) |
 
 ---
 
@@ -312,7 +314,7 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Objetivo | Cómo lo aplicaré |
 |---|---|
-| Microservicios que se comunican | Separar Productos de Aseguradoras en servicios (productos, cotizaciones, notificaciones) unidos por mensajería |
+| Más consumidores de eventos | Agregar a Tienda con Kafka un servicio de notificaciones que escuche las cotizaciones |
 | Base de datos real en pruebas | PostgreSQL con pruebas de integración en Testcontainers |
 | Observabilidad | Trazas y métricas con OpenTelemetry |
 | Infraestructura como código | Despliegue en Azure con Bicep desde GitHub Actions |
@@ -336,6 +338,7 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Fecha | Cambio | Tipo |
 |-------|--------|------|
+| Dic 2026 | Nuevo proyecto Tienda con Kafka: microservicios por eventos con outbox, idempotencia y DLT (920+ pruebas en total) | ✨ feat |
 | Dic 2026 | Más pruebas en Gestión de Inventarios, CRUD de Pedidos y CRUD Inventario (720+ en total) y rechazo de salidas sin stock | ✨ feat |
 | Dic 2026 | Cobertura mínima del 70% exigida con Coverlet en el CI de los 5 proyectos .NET | ✨ feat |
 | Dic 2026 | Contacto por LinkedIn, sin correo público; acceso a las demos con una sola instrucción | 🔧 fix |
