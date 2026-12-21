@@ -248,7 +248,7 @@ Pegar la URL de la API directamente en el navegador devuelve `401`, porque así 
 
 | Proyecto | Qué hace | Tecnologías | Pruebas | CI | Enlaces |
 |----------|----------|-------------|---------|----|------|
-| **🏪 Tienda con Kafka** | Dos microservicios por eventos: productos publica cada cambio con outbox transaccional y cotizaciones mantiene un catálogo local idempotente, con dead letter topic | Java 17, Spring Boot 3.5, WebFlux, R2DBC, Apache Kafka, Docker | 200 | [![CI](https://github.com/joss30sg/Tienda-Kafka-Java/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Tienda-Kafka-Java/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/Tienda-Kafka-Java) |
+| **🏪 Tienda con Kafka** | Dos microservicios por eventos: productos publica cada cambio con outbox transaccional y cotizaciones mantiene un catálogo local idempotente, con dead letter topic, errores RFC 9457 y 100% de cobertura | Java 17, Spring Boot 3.5, WebFlux, R2DBC, Apache Kafka, Docker | 253 | [![CI](https://github.com/joss30sg/Tienda-Kafka-Java/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Tienda-Kafka-Java/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/Tienda-Kafka-Java) |
 | **🛒 Carrito de Compras** | E-commerce full-stack con login JWT, CQRS y pruebas | ASP.NET Core 9, MediatR, Angular 21, xUnit, Vitest | 106 | [![CI](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/APiCarritoDeCompras) |
 | **🏭 Gestión de Inventarios** | Sesión segura con refresh token, kardex, ajuste de stock con control de concurrencia y reportes PDF | .NET 8, EF Core, React 18, SignalR, Docker | 152 | [![CI](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/GestionInventarios) |
 | **📋 CRUD de Pedidos** | Gestión de pedidos con JWT, roles, FluentValidation y Serilog; se prueba con SQL Server o en memoria | ASP.NET Core 8, EF Core, SQL Server, React 18 + Vite | 128 | [![CI](https://github.com/joss30sg/Crud-de-Pedidos/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Crud-de-Pedidos/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/Crud-de-Pedidos) |
@@ -265,15 +265,15 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Práctica | Dónde se ve |
 |---|---|
-| 🧪 **920+ pruebas automatizadas** | JUnit 5 y Reactor Test (165 en Productos de Aseguradoras y 200 en Tienda con Kafka, con Kafka embebido), xUnit, Vitest y Jest en los 7 proyectos · pruebas de integración de la API completa con `WebApplicationFactory` en Gestión de Inventarios |
+| 🧪 **970+ pruebas automatizadas** | JUnit 5 y Reactor Test (165 en Productos de Aseguradoras y 253 en Tienda con Kafka, con Kafka embebido), xUnit, Vitest y Jest en los 7 proyectos · pruebas de integración de la API completa con `WebApplicationFactory` en Gestión de Inventarios |
 | ⚙️ **CI en cada cambio** | GitHub Actions en los 7 repositorios: compila y ejecuta todas las pruebas |
-| 🏗️ **Arquitectura limpia** | Capas Domain, Application, Infrastructure y API en 4 proyectos .NET · pruebas de arquitectura en CRUD Inventario |
+| 🏗️ **Arquitectura limpia** | Capas Domain, Application, Infrastructure y API en 4 proyectos .NET · pruebas de arquitectura en CRUD Inventario y arquitectura hexagonal verificada por pruebas en los dos servicios de Tienda con Kafka |
 | 🔀 **CQRS y programación reactiva** | MediatR en Carrito de Compras · WebFlux y R2DBC en Productos de Aseguradoras y Tienda con Kafka |
 | 📨 **Mensajería con eventos** | Apache Kafka en Tienda con Kafka: outbox transaccional, consumidor idempotente por versión, orden por clave y dead letter topic |
 | 🔐 **Seguridad** | JWT y roles en las APIs · BCrypt · rate limiting · ninguna credencial en el código (user-secrets y `.env`) · en Gestión de Inventarios: token de acceso en memoria y refresh token en cookie `httpOnly` con rotación y detección de reutilización |
 | ☁️ **Despliegue en la nube** | Productos de Aseguradoras en Azure Container Apps, con la imagen publicada en GHCR · Gestión de Inventarios en Render (backend en Docker y frontend estático, definidos en `render.yaml`) |
 | 🧮 **Integridad de datos** | Control de concurrencia optimista (409 Conflict), una sola fuente de verdad del stock, salidas que no pueden dejar el stock en negativo, migraciones de EF Core y kardex auditado en Gestión de Inventarios |
-| 📏 **Calidad medida** | Cobertura mínima del 70% de líneas exigida en el CI de los 7 proyectos: JaCoCo en los 2 proyectos Java y Coverlet en los 5 proyectos .NET (el build falla si baja) |
+| 📏 **Calidad medida** | Cobertura mínima exigida en el CI de los 7 proyectos (el build falla si baja): 70% de líneas con Coverlet en los 5 proyectos .NET y con JaCoCo en Productos de Aseguradoras · en Tienda con Kafka, 80% de todo el servicio y 90% de los casos de uso en líneas, instrucciones y ramas, con 100% real en ambos servicios |
 
 ---
 
@@ -338,6 +338,7 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Fecha | Cambio | Tipo |
 |-------|--------|------|
+| Dic 2026 | Tienda con Kafka: errores RFC 9457 en ambos servicios, cobertura unificada (80% servicio · 90% casos de uso) al 100% y 253 pruebas (970+ en total) | ✨ feat |
 | Dic 2026 | Nuevo proyecto Tienda con Kafka: microservicios por eventos con outbox, idempotencia y DLT (920+ pruebas en total) | ✨ feat |
 | Dic 2026 | Más pruebas en Gestión de Inventarios, CRUD de Pedidos y CRUD Inventario (720+ en total) y rechazo de salidas sin stock | ✨ feat |
 | Dic 2026 | Cobertura mínima del 70% exigida con Coverlet en el CI de los 5 proyectos .NET | ✨ feat |
