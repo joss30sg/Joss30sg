@@ -68,26 +68,33 @@ Puedes probar estos proyectos desde el navegador, sin instalar nada:
 
 </div>
 
-**Qué es:** dos microservicios reactivos de una tienda que se comunican por **Apache Kafka**.
-`product-service` administra los productos y publica cada cambio como evento; `quote-service` mantiene un
-catálogo local con esos eventos y cotiza compras según cantidad y tipo de cliente, aunque `product-service`
-esté caído.
+**En pocas palabras:** una tienda dividida en dos servicios que se avisan cambios por **Apache Kafka**, como un
+sistema de mensajería interna. Cuando se crea, cambia o elimina un producto, `product-service` publica un aviso;
+`quote-service` lo recibe, mantiene su propia copia del catálogo y con ella **cotiza compras aunque el otro
+servicio esté caído**.
 
 ```mermaid
 flowchart LR
-    A[product-service: CRUD y outbox] -->|store.products.v1| K[Apache Kafka]
-    K --> B[quote-service: catálogo local y cotizaciones]
-    B -->|store.quotes.v1| K
-    K -.->|mensajes inválidos| D[Dead Letter Topic]
+    A[product-service: productos] -->|avisa cada cambio| K[Apache Kafka]
+    K --> B[quote-service: catálogo y cotizaciones]
+    B -->|avisa cada cotización| K
+    K -.->|mensajes dañados| D[Dead Letter Topic]
 ```
+
+**Qué problemas reales resuelve:**
+
+| Problema | Cómo lo resuelve | Nombre técnico |
+|---|---|---|
+| Si Kafka falla justo después de guardar, el aviso se pierde | El aviso se guarda en la base junto con el cambio y se envía después | Transactional Outbox |
+| Kafka puede entregar el mismo aviso dos veces | Cada aviso trae un número de versión y los repetidos o atrasados se ignoran | Consumidor idempotente |
+| Un mensaje dañado podría bloquear a los demás | Se aparta a una cola especial para revisarlo, sin detener el resto | Dead Letter Topic |
+| Los avisos de un producto podrían llegar desordenados | Todos los avisos de un producto viajan por el mismo carril | Orden por clave |
 
 | | |
 |---|---|
-| 📨 **Eventos** | Transactional Outbox · consumidor idempotente por versión · orden por clave · Dead Letter Topic con reintentos |
-| ⚙️ **Stack** | Java 17 · Spring Boot 3.5 · WebFlux · R2DBC · Spring Kafka · Kafka 3.9 (KRaft) |
-| 🔐 **Seguridad** | JWT emitido por un servicio y validado por el otro · roles · errores RFC 9457 también en 401 y 403 |
-| 🧪 **Calidad** | 253 tests (Kafka embebido, H2 real, capa web y arquitectura hexagonal verificada) · **100% de cobertura**, con mínimos de 80% en el servicio y 90% en casos de uso que el CI exige |
-| 🚀 **DevOps** | Docker Compose con Kafka, Kafka UI y ambos servicios · CI que prueba y construye las imágenes |
+| ⚙️ **Stack** | Java 17 · Spring Boot 3.5 · WebFlux · R2DBC · Spring Kafka · Kafka 3.9 · Docker Compose |
+| 🔐 **Seguridad** | Un servicio emite el token JWT y el otro lo valida · roles · errores con formato estándar (RFC 9457) |
+| 🧪 **Calidad** | 253 pruebas, incluido Kafka real embebido · **100% de cobertura** · el CI falla si baja del 80% (90% en la lógica de negocio) |
 
 **Cómo probarlo:** con Docker, `docker compose up -d --build` levanta todo. Luego sigue los 4 pasos del
 [README](https://github.com/joss30sg/Tienda-Kafka-Java#ejecutar-con-docker): crear un producto, verlo en Kafka UI
@@ -138,16 +145,16 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joss30sg&theme=radical" alt="Resumen y contribuciones en GitHub" width="95%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joss30sg&theme=radical&v=1797886789" alt="Resumen y contribuciones en GitHub" width="95%" />
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=joss30sg&theme=radical" alt="Estadísticas de GitHub" width="49%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=joss30sg&theme=radical" alt="Lenguajes más usados" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=joss30sg&theme=radical&v=1797886789" alt="Repositorios por lenguaje" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=joss30sg&theme=radical&v=1797886789" alt="Lenguajes más usados" width="49%" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=joss30sg&theme=radical&hide_border=true&locale=es&date_format=j%20M%5B%20Y%5D&cache_seconds=0&v=1775090958" alt="Racha de contribuciones" width="60%" />
+<img src="https://streak-stats.demolab.com/?user=joss30sg&theme=radical&hide_border=true&locale=es&date_format=j%20M%5B%20Y%5D&cache_seconds=0&v=1797886789" alt="Racha de contribuciones" width="60%" />
 
 </div>
 
@@ -195,6 +202,7 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Fecha | Cambio | Tipo |
 |-------|--------|------|
+| Dic 2026 | Proyecto destacado explicado en lenguaje simple (qué problema resuelve cada decisión) y estadísticas actualizadas | 📝 docs |
 | Dic 2026 | Tienda con Kafka pasa a proyecto destacado; perfil más breve (la guía de Productos de Aseguradoras vive en su repositorio) y licencia MIT en los 7 proyectos | 📝 docs |
 | Dic 2026 | Tienda con Kafka: errores RFC 9457 en ambos servicios, cobertura unificada (80% servicio · 90% casos de uso) al 100% y 253 pruebas (970+ en total) | ✨ feat |
 | Dic 2026 | Nuevo proyecto Tienda con Kafka: microservicios por eventos con outbox, idempotencia y DLT (920+ pruebas en total) | ✨ feat |
