@@ -16,7 +16,7 @@
 ## 🚀 Sobre Mí
 
 Desarrollo aplicaciones de punta a punta: APIs en **.NET** y **Java**, interfaces en **Angular** y **React**,
-y despliegue con **Docker** y la nube (**Azure**, **AWS**). Me enfoco en:
+y despliegue con **Docker** en **Azure** y **Render**. Me enfoco en:
 
 - 🏗️ **Arquitectura limpia:** SOLID, patrones de diseño y DDD
 - 🧪 **Pruebas:** unitarias y de integración, con cobertura mínima del 70% exigida en el CI
@@ -34,7 +34,7 @@ y despliegue con **Docker** y la nube (**Azure**, **AWS**). Me enfoco en:
 | **Backend Java** | ![Java](https://img.shields.io/badge/Java%2017-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white) ![Spring WebFlux](https://img.shields.io/badge/Spring%20WebFlux-6DB33F?style=flat&logo=spring&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white) ![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=flat&logo=junit5&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white) |
 | **Bases de datos** | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white) ![H2](https://img.shields.io/badge/H2%20%2F%20R2DBC-09476B?style=flat) |
 | **Frontend** | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat&logo=reactivex&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) |
-| **DevOps y nube** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazon-aws&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white) |
+| **DevOps y nube** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white) |
 
 ---
 
@@ -44,7 +44,7 @@ Puedes probar estos proyectos desde el navegador, sin instalar nada:
 
 | Proyecto | Demo | Repositorio | Qué ver |
 |---|---|---|---|
-| 🛡️ Productos de Aseguradoras | ⚙️ [Backend Swagger en Azure](https://product-service.bravesmoke-0e1e50b8.eastus.azurecontainerapps.io/swagger-ui/index.html) | [Crud-con-Java-17-Productos](https://github.com/joss30sg/Crud-con-Java-17-Productos) | Documentación de la API reactiva con Java 17 |
+| 🛡️ Productos de Aseguradoras | ⚙️ [Backend Swagger en Azure](https://product-service.bravesmoke-0e1e50b8.eastus.azurecontainerapps.io/swagger-ui/index.html) | [Crud-con-Java-17-Productos](https://github.com/joss30sg/Crud-con-Java-17-Productos) | Documentación de la API reactiva con Java 17 · [guía para ejecutarla con tu `.env` o desplegar tu copia](https://github.com/joss30sg/Crud-con-Java-17-Productos/blob/master/docs/ejecutar-y-desplegar.md) |
 | 🏭 Gestión de Inventarios | 🖥️ [Frontend web](https://inventarios-web.onrender.com/login)<br/>⚙️ [Backend API (Swagger)](https://inventarios-api-a4pa.onrender.com/index.html) | [GestionInventarios](https://github.com/joss30sg/GestionInventarios) | Aplicación completa: búsqueda con autocompletado, ajuste de stock e historial de movimientos |
 
 > ⏱️ Usan planes gratuitos: la primera carga puede tardar entre 30 y 50 segundos mientras el servicio despierta.
@@ -57,190 +57,47 @@ Puedes probar estos proyectos desde el navegador, sin instalar nada:
 
 ## ⭐ Proyecto Destacado
 
-### 🛡️ Productos de Aseguradoras · Microservicio reactivo con Java 17
+### 🏪 Tienda con Kafka · Microservicios por eventos con Java 17
 
 <div align="center">
 
-[![Demo en vivo](https://img.shields.io/badge/Demo%20en%20vivo-Swagger%20UI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://product-service.bravesmoke-0e1e50b8.eastus.azurecontainerapps.io/swagger-ui/index.html)
-[![Código](https://img.shields.io/badge/C%C3%B3digo-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/joss30sg/Crud-con-Java-17-Productos)
-[![Documentación](https://img.shields.io/badge/Documentaci%C3%B3n-README-0A66C2?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/joss30sg/Crud-con-Java-17-Productos/blob/master/backend/README.md)
-[![Imagen Docker](https://img.shields.io/badge/Imagen-GHCR-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://github.com/joss30sg/Crud-con-Java-17-Productos/pkgs/container/crud-con-java-17-productos)
+[![Código](https://img.shields.io/badge/C%C3%B3digo-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/joss30sg/Tienda-Kafka-Java)
+[![Documentación](https://img.shields.io/badge/Documentaci%C3%B3n-README-0A66C2?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/joss30sg/Tienda-Kafka-Java#readme)
 
-[![CI](https://github.com/joss30sg/Crud-con-Java-17-Productos/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Crud-con-Java-17-Productos/actions/workflows/ci.yml)
-[![Publicación Docker](https://github.com/joss30sg/Crud-con-Java-17-Productos/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/joss30sg/Crud-con-Java-17-Productos/actions/workflows/docker-publish.yml)
+[![CI](https://github.com/joss30sg/Tienda-Kafka-Java/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Tienda-Kafka-Java/actions/workflows/ci.yml)
 
 </div>
 
-**Qué es:** una API REST para administrar el catálogo de productos de seguros (vida, salud, vehicular, hogar,
-viajes y accidentes): crear, consultar, editar y eliminar productos, con usuarios y roles.
-Está desplegada en **Azure Container Apps**.
+**Qué es:** dos microservicios reactivos de una tienda que se comunican por **Apache Kafka**.
+`product-service` administra los productos y publica cada cambio como evento; `quote-service` mantiene un
+catálogo local con esos eventos y cotiza compras según cantidad y tipo de cliente, aunque `product-service`
+esté caído.
+
+```mermaid
+flowchart LR
+    A[product-service<br/>CRUD + outbox] -- store.products.v1 --> K[(Apache Kafka)]
+    K --> B[quote-service<br/>catálogo local + cotizaciones]
+    B -- store.quotes.v1 --> K
+    K -. mensajes inválidos .-> D[Dead Letter Topic]
+```
 
 | | |
 |---|---|
-| ⚙️ **Stack** | Java 17 · Spring Boot 3.5 · WebFlux · Spring Data R2DBC · H2 |
-| 🔐 **Seguridad** | Spring Security · JWT / OAuth2 Resource Server · roles ADMIN y USER |
-| 🧪 **Calidad** | 165 tests (JUnit 5, Reactor Test) · cobertura mínima del 70% con JaCoCo |
-| 🚀 **DevOps** | Docker y docker-compose · CI en Windows, Linux y macOS · imagen en GHCR · Azure |
-| 📄 **API** | Documentada con OpenAPI / Swagger UI · colección de Postman |
+| 📨 **Eventos** | Transactional Outbox · consumidor idempotente por versión · orden por clave · Dead Letter Topic con reintentos |
+| ⚙️ **Stack** | Java 17 · Spring Boot 3.5 · WebFlux · R2DBC · Spring Kafka · Kafka 3.9 (KRaft) |
+| 🔐 **Seguridad** | JWT emitido por un servicio y validado por el otro · roles · errores RFC 9457 también en 401 y 403 |
+| 🧪 **Calidad** | 253 tests (Kafka embebido, H2 real, capa web y arquitectura hexagonal verificada) · **100% de cobertura**, con mínimos de 80% en el servicio y 90% en casos de uso que el CI exige |
+| 🚀 **DevOps** | Docker Compose con Kafka, Kafka UI y ambos servicios · CI que prueba y construye las imágenes |
 
-#### 🧭 ¿Cómo lo pruebo?
+**Cómo probarlo:** con Docker, `docker compose up -d --build` levanta todo. Luego sigue los 4 pasos del
+[README](https://github.com/joss30sg/Tienda-Kafka-Java#ejecutar-con-docker): crear un producto, verlo en Kafka UI
+y cotizarlo con el mismo token.
 
-| Opción | Para qué sirve | Qué necesitas |
-|---|---|---|
-| **A. Ver la demo en Azure** | Recorrer la documentación de la API en Swagger | Solo el navegador |
-| **B. Ejecutarlo en tu máquina** | Probar todos los endpoints con tus propias credenciales | Docker y un archivo `.env` |
-| **C. Desplegar tu copia en Azure** | Tener tu propia API pública con el mismo `.env` | Docker, Azure CLI y una suscripción de Azure |
-
-> 🔒 Las credenciales de la demo son privadas y no se publican. Para ejecutar los endpoints usa la opción B o C:
-> tú eliges usuario y contraseña en tu `.env`. Nunca subas ese archivo a GitHub ni compartas sus valores.
-
-<details>
-<summary><b>A. Ver la demo en Azure</b></summary>
-
-<br/>
-
-1. Abre la [demo en Swagger UI](https://product-service.bravesmoke-0e1e50b8.eastus.azurecontainerapps.io/swagger-ui/index.html).
-2. La primera carga puede tardar 30–45 segundos: el servicio se apaga cuando no se usa y vuelve a arrancar.
-3. Revisa los endpoints, los modelos de datos y los códigos de respuesta.
-
-</details>
-
-<details>
-<summary><b>B. Ejecutarlo en tu máquina con tu propio <code>.env</code></b></summary>
-
-<br/>
-
-No necesitas Java, solo [Docker Desktop](https://www.docker.com/products/docker-desktop/).
-
-**1. Clona el repositorio**
-
-```bash
-git clone https://github.com/joss30sg/Crud-con-Java-17-Productos.git
-cd Crud-con-Java-17-Productos
-```
-
-**2. Crea tu archivo `.env`** en la raíz, junto a `docker-compose.yml`, y escribe **tus** valores:
-
-```properties
-APP_JWT_SECRET=<mínimo 32 caracteres aleatorios>
-APP_ADMIN_USER=admin
-APP_ADMIN_PASSWORD=<elige una contraseña>
-APP_VIEWER_USER=consulta
-APP_VIEWER_PASSWORD=<elige otra contraseña>
-DB_USERNAME=product_user
-DB_PASSWORD=<elige una contraseña>
-```
-
-Para generar el `APP_JWT_SECRET`:
-
-```bash
-openssl rand -hex 32                                                                 # Linux, macOS o Git Bash
-[Convert]::ToHexString([Security.Cryptography.RandomNumberGenerator]::GetBytes(32))  # PowerShell 7
-```
-
-El proyecto ya ignora el `.env` en Git. Si no lo creas, el contenedor genera credenciales aleatorias y las
-muestra con `docker compose logs product-service`.
-
-**3. Levanta el servicio**
-
-```bash
-docker compose up -d --build
-docker compose ps        # espera a que STATUS diga "healthy"
-```
-
-**4. Ingresa en Swagger**
-
-1. Abre http://localhost:8080 (redirige a Swagger UI).
-2. Pulsa **Authorize** y escribe el usuario y la contraseña de tu `.env`:
-   - `APP_ADMIN_USER` / `APP_ADMIN_PASSWORD` → rol **ADMIN**: crear, editar y eliminar
-   - `APP_VIEWER_USER` / `APP_VIEWER_PASSWORD` → rol **USER**: solo consultar
-3. Elige un endpoint y pulsa **Try it out** → **Execute**. Swagger pide el token JWT y lo envía por ti.
-
-Para detenerlo: `docker compose down` (con `-v` también borra los datos).
-
-</details>
-
-<details>
-<summary><b>C. Desplegar tu propia copia en Azure con el mismo <code>.env</code></b></summary>
-
-<br/>
-
-Usa la imagen ya publicada en GHCR y los valores de tu `.env`. En Azure las contraseñas se guardan como
-**secretos** de la Container App, no como texto visible. Los comandos son para Bash (en Windows, Git Bash).
-
-**1. Carga tu `.env` en la terminal e inicia sesión**
-
-```bash
-set -a; source .env; set +a
-az login
-az extension add --name containerapp --upgrade
-```
-
-**2. Crea el grupo de recursos y el entorno**
-
-```bash
-az group create --name rg-productos --location eastus
-az containerapp env create --name env-productos --resource-group rg-productos --location eastus
-```
-
-**3. Crea la aplicación con tus secretos**
-
-```bash
-az containerapp create \
-  --name product-service --resource-group rg-productos --environment env-productos \
-  --image ghcr.io/joss30sg/crud-con-java-17-productos:1.0.0 \
-  --target-port 8080 --ingress external \
-  --cpu 0.5 --memory 1.0Gi --min-replicas 0 --max-replicas 1 \
-  --secrets jwt-secret="$APP_JWT_SECRET" admin-password="$APP_ADMIN_PASSWORD" \
-            viewer-password="$APP_VIEWER_PASSWORD" db-password="$DB_PASSWORD" \
-  --env-vars SPRING_PROFILES_ACTIVE=docker APP_DOCS_ENABLED=true \
-             APP_ADMIN_USER="$APP_ADMIN_USER" APP_VIEWER_USER="$APP_VIEWER_USER" DB_USERNAME="$DB_USERNAME" \
-             APP_JWT_SECRET=secretref:jwt-secret APP_ADMIN_PASSWORD=secretref:admin-password \
-             APP_VIEWER_PASSWORD=secretref:viewer-password DB_PASSWORD=secretref:db-password
-```
-
-**4. Abre tu Swagger**
-
-```bash
-echo "https://$(az containerapp show --name product-service --resource-group rg-productos \
-  --query properties.configuration.ingress.fqdn -o tsv)/swagger-ui/index.html"
-```
-
-Ingresa con **Authorize** usando el mismo usuario y contraseña de tu `.env`, igual que en local.
-
-> `--min-replicas 0` apaga la app cuando no se usa (menor costo, primera carga más lenta). La base H2 vive
-> dentro del contenedor: los datos se reinician cuando la app se reinicia.
-> Para borrar todo: `az group delete --name rg-productos`.
-
-</details>
-
-<details>
-<summary><b>📋 Endpoints de la API</b></summary>
-
-<br/>
-
-| Método | Ruta | Rol |
-|---|---|---|
-| `POST` | `/api/v1/auth/token` | público |
-| `GET` | `/api/v1/insurance-products?page=0&size=20` | USER, ADMIN |
-| `GET` | `/api/v1/insurance-products/all` | USER, ADMIN |
-| `GET` | `/api/v1/insurance-products/{id}` | USER, ADMIN |
-| `POST` | `/api/v1/insurance-products` | ADMIN |
-| `PUT` | `/api/v1/insurance-products/{id}` (con `If-Match`) | ADMIN |
-| `DELETE` | `/api/v1/insurance-products/{id}` | ADMIN |
-
-Pegar la URL de la API directamente en el navegador devuelve `401`, porque así no se envía el token.
-
-</details>
-
-📖 **Más en el README del proyecto:**
-[Inicio rápido](https://github.com/joss30sg/Crud-con-Java-17-Productos/blob/master/backend/README.md#1-inicio-rápido) ·
-[Docker](https://github.com/joss30sg/Crud-con-Java-17-Productos/blob/master/backend/README.md#2-compilar-y-ejecutar-con-docker) ·
-[Tests y cobertura](https://github.com/joss30sg/Crud-con-Java-17-Productos/blob/master/backend/README.md#4-tests-y-reporte-de-cobertura) ·
-[Endpoints](https://github.com/joss30sg/Crud-con-Java-17-Productos/blob/master/backend/README.md#5-endpoints) ·
-[cURL y Postman](https://github.com/joss30sg/Crud-con-Java-17-Productos/blob/master/backend/README.md#6-ejemplos-de-consumo-curl-y-postman) ·
-[Swagger UI](https://github.com/joss30sg/Crud-con-Java-17-Productos/blob/master/backend/README.md#swagger-ui) ·
-[Arquitectura](https://github.com/joss30sg/Crud-con-Java-17-Productos/blob/master/backend/README.md#7-arquitectura-y-decisiones)
+📖 **Más en el repositorio:**
+[Flujo de una cotización](https://github.com/joss30sg/Tienda-Kafka-Java#flujo-de-una-cotización) ·
+[Decisiones de diseño](https://github.com/joss30sg/Tienda-Kafka-Java#decisiones-de-diseño) ·
+[product-service](https://github.com/joss30sg/Tienda-Kafka-Java/blob/main/product-service/README.md) ·
+[quote-service](https://github.com/joss30sg/Tienda-Kafka-Java/blob/main/quote-service/README.md)
 
 ---
 
@@ -248,7 +105,7 @@ Pegar la URL de la API directamente en el navegador devuelve `401`, porque así 
 
 | Proyecto | Qué hace | Tecnologías | Pruebas | CI | Enlaces |
 |----------|----------|-------------|---------|----|------|
-| **🏪 Tienda con Kafka** | Dos microservicios por eventos: productos publica cada cambio con outbox transaccional y cotizaciones mantiene un catálogo local idempotente, con dead letter topic, errores RFC 9457 y 100% de cobertura | Java 17, Spring Boot 3.5, WebFlux, R2DBC, Apache Kafka, Docker | 253 | [![CI](https://github.com/joss30sg/Tienda-Kafka-Java/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Tienda-Kafka-Java/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/Tienda-Kafka-Java) |
+| **🛡️ Productos de Aseguradoras** | API reactiva del catálogo de seguros con JWT, roles y concurrencia optimista (ETag/If-Match), desplegada en Azure Container Apps con su imagen en GHCR | Java 17, Spring Boot 3.5, WebFlux, R2DBC, Docker, Azure | 165 | [![CI](https://github.com/joss30sg/Crud-con-Java-17-Productos/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Crud-con-Java-17-Productos/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/Crud-con-Java-17-Productos) · [🧭 Cómo probarlo](https://github.com/joss30sg/Crud-con-Java-17-Productos/blob/master/docs/ejecutar-y-desplegar.md) |
 | **🛒 Carrito de Compras** | E-commerce full-stack con login JWT, CQRS y pruebas | ASP.NET Core 9, MediatR, Angular 21, xUnit, Vitest | 106 | [![CI](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/APiCarritoDeCompras) |
 | **🏭 Gestión de Inventarios** | Sesión segura con refresh token, kardex, ajuste de stock con control de concurrencia y reportes PDF | .NET 8, EF Core, React 18, SignalR, Docker | 152 | [![CI](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/GestionInventarios) |
 | **📋 CRUD de Pedidos** | Gestión de pedidos con JWT, roles, FluentValidation y Serilog; se prueba con SQL Server o en memoria | ASP.NET Core 8, EF Core, SQL Server, React 18 + Vite | 128 | [![CI](https://github.com/joss30sg/Crud-de-Pedidos/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Crud-de-Pedidos/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/Crud-de-Pedidos) |
@@ -303,7 +160,7 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 | APIs REST escalables | Componentes reutilizables | Git y GitHub Flow |
 | Repository, Factory, CQRS | RxJS y programación reactiva | Docker y docker-compose |
 | JWT y OAuth2 | Interceptores y guards | CI/CD con GitHub Actions |
-| Pruebas y cobertura | Diseño responsive | Azure y AWS |
+| Pruebas y cobertura | Diseño responsive | Azure y Render |
 | Optimización de base de datos | UX/UI cuidada | Linux |
 
 > *"El mejor código es aquel que otros desarrolladores pueden entender y mantener sin necesidad de hacerte preguntas."*
@@ -338,6 +195,7 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Fecha | Cambio | Tipo |
 |-------|--------|------|
+| Dic 2026 | Tienda con Kafka pasa a proyecto destacado; perfil más breve (la guía de Productos de Aseguradoras vive en su repositorio) y licencia MIT en los 7 proyectos | 📝 docs |
 | Dic 2026 | Tienda con Kafka: errores RFC 9457 en ambos servicios, cobertura unificada (80% servicio · 90% casos de uso) al 100% y 253 pruebas (970+ en total) | ✨ feat |
 | Dic 2026 | Nuevo proyecto Tienda con Kafka: microservicios por eventos con outbox, idempotencia y DLT (920+ pruebas en total) | ✨ feat |
 | Dic 2026 | Más pruebas en Gestión de Inventarios, CRUD de Pedidos y CRUD Inventario (720+ en total) y rechazo de salidas sin stock | ✨ feat |
