@@ -75,10 +75,10 @@ esté caído.
 
 ```mermaid
 flowchart LR
-    A[product-service<br/>CRUD + outbox] -- store.products.v1 --> K[(Apache Kafka)]
-    K --> B[quote-service<br/>catálogo local + cotizaciones]
-    B -- store.quotes.v1 --> K
-    K -. mensajes inválidos .-> D[Dead Letter Topic]
+    A[product-service: CRUD y outbox] -->|store.products.v1| K[Apache Kafka]
+    K --> B[quote-service: catálogo local y cotizaciones]
+    B -->|store.quotes.v1| K
+    K -.->|mensajes inválidos| D[Dead Letter Topic]
 ```
 
 | | |
