@@ -16,7 +16,7 @@
 ## 🚀 Sobre Mí
 
 Desarrollo aplicaciones de punta a punta: APIs en **.NET** y **Java**, interfaces en **Angular** y **React**,
-y despliegue con **Docker** en **Azure** y **Render**. Me enfoco en:
+y despliegue con **Docker** en **Azure** y **AWS**. Me enfoco en:
 
 - 🏗️ **Arquitectura limpia:** SOLID, patrones de diseño y DDD
 - 🧪 **Pruebas:** unitarias y de integración, con cobertura mínima del 70% exigida en el CI
