@@ -34,7 +34,7 @@ y despliegue con **Docker** en **Azure** y **AWS**. Me enfoco en:
 | **Backend Java** | ![Java](https://img.shields.io/badge/Java%2017-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white) ![Spring WebFlux](https://img.shields.io/badge/Spring%20WebFlux-6DB33F?style=flat&logo=spring&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white) ![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=flat&logo=junit5&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white) |
 | **Bases de datos** | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![H2](https://img.shields.io/badge/H2%20%2F%20R2DBC-09476B?style=flat) ![Testcontainers](https://img.shields.io/badge/Testcontainers-291A3F?style=flat&logo=testcontainers&logoColor=white) |
 | **Frontend** | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat&logo=reactivex&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) |
-| **DevOps y nube** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white) |
+| **DevOps y nube** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat&logo=opentelemetry&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white) ![Jaeger](https://img.shields.io/badge/Jaeger-66CFE3?style=flat&logo=jaeger&logoColor=black) |
 
 ---
 
@@ -94,8 +94,9 @@ flowchart LR
 |---|---|
 | ⚙️ **Stack** | Java 17 · Spring Boot 3.5 · WebFlux · R2DBC · **PostgreSQL 17** (una base por servicio) · Spring Kafka · Kafka 3.9 · Docker Compose |
 | 🔐 **Seguridad** | Un servicio emite el token JWT y el otro lo valida · roles · errores con formato estándar (RFC 9457) |
-| 🧪 **Calidad** | 253 pruebas contra **PostgreSQL real (Testcontainers)** y Kafka embebido · **100% de cobertura** · el CI falla si baja del 80% (90% en la lógica de negocio) |
-| 🔁 **CI de punta a punta** | En cada cambio levanta todo con Docker Compose, crea un producto, comprueba que llega por Kafka y que la cotización sale con el precio correcto |
+| 🧪 **Calidad** | 265 pruebas contra **PostgreSQL real (Testcontainers)** y Kafka embebido · **100% de cobertura** · el CI falla si baja del 80% (90% en la lógica de negocio) |
+| 🔭 **Observabilidad** | Trazas en **Jaeger** que siguen una petición de un servicio a otro **sin cortarse en el outbox** · métricas de negocio en **Prometheus** y panel en **Grafana** · logs con `traceId` |
+| 🔁 **CI de punta a punta** | En cada cambio levanta todo con Docker Compose, crea un producto, comprueba que llega por Kafka y que la cotización sale con el precio correcto, y que la traza en Jaeger, las métricas, el panel de Grafana y los logs con `traceId` funcionen |
 
 **Cómo probarlo:** con Docker, `docker compose up -d --build` levanta todo. Luego sigue los 4 pasos del
 [README](https://github.com/joss30sg/Tienda-Kafka-Java#ejecutar-con-docker): crear un producto, verlo en Kafka UI
@@ -130,11 +131,12 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Práctica | Dónde se ve |
 |---|---|
-| 🧪 **970+ pruebas automatizadas** | JUnit 5 y Reactor Test (165 en Productos de Aseguradoras y 253 en Tienda con Kafka, con Kafka embebido y PostgreSQL en Testcontainers), xUnit, Vitest y Jest en los 7 proyectos · pruebas de integración de la API completa con `WebApplicationFactory` en Gestión de Inventarios |
+| 🧪 **980+ pruebas automatizadas** | JUnit 5 y Reactor Test (165 en Productos de Aseguradoras y 265 en Tienda con Kafka, con Kafka embebido y PostgreSQL en Testcontainers), xUnit, Vitest y Jest en los 7 proyectos · pruebas de integración de la API completa con `WebApplicationFactory` en Gestión de Inventarios |
 | ⚙️ **CI en cada cambio** | GitHub Actions en los 7 repositorios: compila y ejecuta todas las pruebas · en Tienda con Kafka, además, una prueba de punta a punta con Docker Compose · cambios grandes entregados por pull request |
 | 🏗️ **Arquitectura limpia** | Capas Domain, Application, Infrastructure y API en 4 proyectos .NET · pruebas de arquitectura en CRUD Inventario y arquitectura hexagonal verificada por pruebas en los dos servicios de Tienda con Kafka |
 | 🔀 **CQRS y programación reactiva** | MediatR en Carrito de Compras · WebFlux y R2DBC en Productos de Aseguradoras y Tienda con Kafka |
 | 📨 **Mensajería con eventos** | Apache Kafka en Tienda con Kafka: outbox transaccional, consumidor idempotente por versión, orden por clave y dead letter topic |
+| 🔭 **Observabilidad** | Tienda con Kafka: trazas distribuidas con OpenTelemetry y Jaeger (la traza continúa a través del outbox y de Kafka), métricas de negocio en Prometheus, panel en Grafana y logs con `traceId`, todo comprobado en el CI |
 | 🔐 **Seguridad** | JWT y roles en las APIs · BCrypt · rate limiting · ninguna credencial en el código (user-secrets y `.env`) · en Gestión de Inventarios: token de acceso en memoria y refresh token en cookie `httpOnly` con rotación y detección de reutilización |
 | ☁️ **Despliegue en la nube** | Productos de Aseguradoras en Azure Container Apps, con la imagen publicada en GHCR · Gestión de Inventarios en Render (backend en Docker y frontend estático, definidos en `render.yaml`) |
 | 🧮 **Integridad de datos** | Control de concurrencia optimista (409 Conflict), una sola fuente de verdad del stock, salidas que no pueden dejar el stock en negativo, migraciones de EF Core y kardex auditado en Gestión de Inventarios |
@@ -181,7 +183,7 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 |---|---|
 | Más consumidores de eventos | Agregar a Tienda con Kafka un servicio de notificaciones que escuche las cotizaciones |
 | Relay con varias instancias | Publicar el outbox de Tienda con Kafka con `SELECT … FOR UPDATE SKIP LOCKED` en PostgreSQL |
-| Observabilidad | Trazas y métricas con OpenTelemetry |
+| Contrato de eventos | Esquema versionado de los eventos de Kafka con una prueba de compatibilidad entre servicios |
 | Infraestructura como código | Despliegue en Azure con Bicep desde GitHub Actions |
 
 ---
@@ -203,6 +205,7 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Fecha | Cambio | Tipo |
 |-------|--------|------|
+| Dic 2026 | Tienda con Kafka suma observabilidad: trazas en Jaeger que cruzan el outbox, métricas en Prometheus, panel en Grafana y logs con traceId, verificados en el CI (980+ pruebas en total) | ✨ feat |
 | Dic 2026 | Tienda con Kafka migra a PostgreSQL 17 (una base por servicio), con Testcontainers y prueba de punta a punta en el CI, entregado por pull request | ✨ feat |
 | Dic 2026 | Proyecto destacado explicado en lenguaje simple (qué problema resuelve cada decisión) y estadísticas actualizadas | 📝 docs |
 | Dic 2026 | Tienda con Kafka pasa a proyecto destacado; perfil más breve (la guía de Productos de Aseguradoras vive en su repositorio) y licencia MIT en los 7 proyectos | 📝 docs |
