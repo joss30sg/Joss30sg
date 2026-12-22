@@ -18,7 +18,7 @@
 Desarrollo aplicaciones de punta a punta: APIs en **.NET** y **Java**, interfaces en **Angular** y **React**,
 y despliegue con **Docker** en **Azure** y **AWS**. Me enfoco en:
 
-- 🏗️ **Arquitectura limpia:** SOLID, patrones de diseño y DDD
+- 🏗️ **Arquitectura limpia:** SOLID, patrones de diseño y conceptos de DDD
 - 🧪 **Pruebas:** unitarias y de integración, con cobertura mínima del 70% exigida en el CI
 - 🔐 **Seguridad:** JWT, OAuth2, CORS y buenas prácticas OWASP
 - 📚 **Documentación:** README claros, Swagger y colecciones de Postman
@@ -117,7 +117,7 @@ y cotizarlo con el mismo token.
 | Proyecto | Qué hace | Tecnologías | Pruebas | CI | Enlaces |
 |----------|----------|-------------|---------|----|------|
 | **🛡️ Productos de Aseguradoras** | API reactiva del catálogo de seguros con JWT, roles y concurrencia optimista (ETag/If-Match), desplegada en Azure Container Apps con su imagen en GHCR | Java 17, Spring Boot 3.5, WebFlux, R2DBC, Docker, Azure | 165 | [![CI](https://github.com/joss30sg/Crud-con-Java-17-Productos/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Crud-con-Java-17-Productos/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/Crud-con-Java-17-Productos) · [🧭 Cómo probarlo](https://github.com/joss30sg/Crud-con-Java-17-Productos/blob/master/docs/ejecutar-y-desplegar.md) |
-| **🛒 Carrito de Compras** | E-commerce full-stack con login JWT, CQRS y pruebas | ASP.NET Core 9, MediatR, Angular 21, xUnit, Vitest | 106 | [![CI](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/APiCarritoDeCompras) |
+| **🛒 Carrito de Compras** | E-commerce full-stack con login JWT, CQRS y pruebas | ASP.NET Core 9, MediatR, Angular 21, xUnit, Vitest | 234 | [![CI](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/APiCarritoDeCompras) |
 | **🏭 Gestión de Inventarios** | Sesión segura con refresh token, kardex, ajuste de stock con control de concurrencia y reportes PDF | .NET 8, EF Core, React 18, SignalR, Docker | 152 | [![CI](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/GestionInventarios) |
 | **📋 CRUD de Pedidos** | Gestión de pedidos con JWT, roles, FluentValidation y Serilog; se prueba con SQL Server o en memoria | ASP.NET Core 8, EF Core, SQL Server, React 18 + Vite | 128 | [![CI](https://github.com/joss30sg/Crud-de-Pedidos/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Crud-de-Pedidos/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/Crud-de-Pedidos) |
 | **✅ API Gestión Tareas** | API REST full-stack con casos límite, rate limiting y health checks | .NET 8, EF Core, React Native Web + Vite, Docker | 102 | [![CI](https://github.com/joss30sg/ApiGestionTarea/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/joss30sg/ApiGestionTarea/actions/workflows/ci-cd.yml) | [📂 Repositorio](https://github.com/joss30sg/ApiGestionTarea) |
@@ -133,7 +133,7 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Práctica | Dónde se ve |
 |---|---|
-| 🧪 **1000+ pruebas automatizadas** | JUnit 5 y Reactor Test (165 en Productos de Aseguradoras y 287 en Tienda con Kafka, con Kafka embebido y PostgreSQL en Testcontainers), xUnit, Vitest y Jest en los 7 proyectos · pruebas de integración de la API completa con `WebApplicationFactory` en Gestión de Inventarios |
+| 🧪 **1100+ pruebas automatizadas** | JUnit 5 y Reactor Test (165 en Productos de Aseguradoras y 287 en Tienda con Kafka, con Kafka embebido y PostgreSQL en Testcontainers), xUnit, Vitest y Jest en los 7 proyectos · pruebas de integración de la API completa con `WebApplicationFactory` en Gestión de Inventarios |
 | ⚙️ **CI en cada cambio** | GitHub Actions en los 7 repositorios: compila y ejecuta todas las pruebas · en Tienda con Kafka, además, una prueba de punta a punta con Docker Compose · cambios grandes entregados por pull request |
 | 🏗️ **Arquitectura limpia** | Capas Domain, Application, Infrastructure y API en 4 proyectos .NET · pruebas de arquitectura en CRUD Inventario y arquitectura hexagonal verificada por pruebas en los dos servicios de Tienda con Kafka |
 | 🔀 **CQRS y programación reactiva** | MediatR en Carrito de Compras · WebFlux y R2DBC en Productos de Aseguradoras y Tienda con Kafka |
@@ -207,6 +207,7 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Fecha | Cambio | Tipo |
 |-------|--------|------|
+| Dic 2026 | Cifras revisadas contra el CI de cada repositorio: 1100+ pruebas (234 en Carrito de Compras) y "conceptos de DDD" en lugar de "DDD" | 📝 docs |
 | Dic 2026 | Tienda con Kafka: contrato de eventos con esquemas JSON, relay para varias instancias (`SKIP LOCKED`) y DLT sin datos internos, entregados por pull request (1000+ pruebas en total) | ✨ feat |
 | Dic 2026 | Tienda con Kafka suma observabilidad: trazas en Jaeger que cruzan el outbox, métricas en Prometheus, panel en Grafana y logs con traceId, verificados en el CI (980+ pruebas en total) | ✨ feat |
 | Dic 2026 | Tienda con Kafka migra a PostgreSQL 17 (una base por servicio), con Testcontainers y prueba de punta a punta en el CI, entregado por pull request | ✨ feat |
