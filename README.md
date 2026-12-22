@@ -94,8 +94,10 @@ flowchart LR
 |---|---|
 | ⚙️ **Stack** | Java 17 · Spring Boot 3.5 · WebFlux · R2DBC · **PostgreSQL 17** (una base por servicio) · Spring Kafka · Kafka 3.9 · Docker Compose |
 | 🔐 **Seguridad** | Un servicio emite el token JWT y el otro lo valida · roles · errores con formato estándar (RFC 9457) |
-| 🧪 **Calidad** | 265 pruebas contra **PostgreSQL real (Testcontainers)** y Kafka embebido · **100% de cobertura** · el CI falla si baja del 80% (90% en la lógica de negocio) |
+| 🧪 **Calidad** | 287 pruebas contra **PostgreSQL real (Testcontainers)** y Kafka embebido · **100% de cobertura** · el CI falla si baja del 80% (90% en la lógica de negocio) |
 | 🔭 **Observabilidad** | Trazas en **Jaeger** que siguen una petición de un servicio a otro **sin cortarse en el outbox** · métricas de negocio en **Prometheus** y panel en **Grafana** · logs con `traceId` |
+| 📜 **Contrato de eventos** | Cada mensaje de Kafka tiene un esquema JSON versionado en un [catálogo de eventos](https://github.com/joss30sg/Tienda-Kafka-Java/tree/main/contracts/events) · las pruebas validan los mensajes reales y el CI los imprime en cada ejecución |
+| ⚖️ **Varias instancias** | El outbox reserva sus eventos con `FOR UPDATE SKIP LOCKED`: con varias réplicas del servicio, ningún evento se publica dos veces (probado con dos réplicas reales sobre PostgreSQL) |
 | 🔁 **CI de punta a punta** | En cada cambio levanta todo con Docker Compose, crea un producto, comprueba que llega por Kafka y que la cotización sale con el precio correcto, y que la traza en Jaeger, las métricas, el panel de Grafana y los logs con `traceId` funcionen |
 
 **Cómo probarlo:** con Docker, `docker compose up -d --build` levanta todo. Luego sigue los 4 pasos del
@@ -131,11 +133,11 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Práctica | Dónde se ve |
 |---|---|
-| 🧪 **980+ pruebas automatizadas** | JUnit 5 y Reactor Test (165 en Productos de Aseguradoras y 265 en Tienda con Kafka, con Kafka embebido y PostgreSQL en Testcontainers), xUnit, Vitest y Jest en los 7 proyectos · pruebas de integración de la API completa con `WebApplicationFactory` en Gestión de Inventarios |
+| 🧪 **1000+ pruebas automatizadas** | JUnit 5 y Reactor Test (165 en Productos de Aseguradoras y 287 en Tienda con Kafka, con Kafka embebido y PostgreSQL en Testcontainers), xUnit, Vitest y Jest en los 7 proyectos · pruebas de integración de la API completa con `WebApplicationFactory` en Gestión de Inventarios |
 | ⚙️ **CI en cada cambio** | GitHub Actions en los 7 repositorios: compila y ejecuta todas las pruebas · en Tienda con Kafka, además, una prueba de punta a punta con Docker Compose · cambios grandes entregados por pull request |
 | 🏗️ **Arquitectura limpia** | Capas Domain, Application, Infrastructure y API en 4 proyectos .NET · pruebas de arquitectura en CRUD Inventario y arquitectura hexagonal verificada por pruebas en los dos servicios de Tienda con Kafka |
 | 🔀 **CQRS y programación reactiva** | MediatR en Carrito de Compras · WebFlux y R2DBC en Productos de Aseguradoras y Tienda con Kafka |
-| 📨 **Mensajería con eventos** | Apache Kafka en Tienda con Kafka: outbox transaccional, consumidor idempotente por versión, orden por clave y dead letter topic |
+| 📨 **Mensajería con eventos** | Apache Kafka en Tienda con Kafka: outbox transaccional, consumidor idempotente por versión, orden por clave y dead letter topic · varias réplicas sin duplicados (`SKIP LOCKED`) · contrato de eventos con esquemas JSON · mensajes del DLT sin datos internos |
 | 🔭 **Observabilidad** | Tienda con Kafka: trazas distribuidas con OpenTelemetry y Jaeger (la traza continúa a través del outbox y de Kafka), métricas de negocio en Prometheus, panel en Grafana y logs con `traceId`, todo comprobado en el CI |
 | 🔐 **Seguridad** | JWT y roles en las APIs · BCrypt · rate limiting · ninguna credencial en el código (user-secrets y `.env`) · en Gestión de Inventarios: token de acceso en memoria y refresh token en cookie `httpOnly` con rotación y detección de reutilización |
 | ☁️ **Despliegue en la nube** | Productos de Aseguradoras en Azure Container Apps, con la imagen publicada en GHCR · Gestión de Inventarios en Render (backend en Docker y frontend estático, definidos en `render.yaml`) |
@@ -182,8 +184,8 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 | Objetivo | Cómo lo aplicaré |
 |---|---|
 | Más consumidores de eventos | Agregar a Tienda con Kafka un servicio de notificaciones que escuche las cotizaciones |
-| Relay con varias instancias | Publicar el outbox de Tienda con Kafka con `SELECT … FOR UPDATE SKIP LOCKED` en PostgreSQL |
-| Contrato de eventos | Esquema versionado de los eventos de Kafka con una prueba de compatibilidad entre servicios |
+| Migraciones versionadas | Flyway para los cambios de esquema en Tienda con Kafka |
+| Pruebas de carga | k6 sobre Tienda con Kafka, con resultados y límites publicados |
 | Infraestructura como código | Despliegue en Azure con Bicep desde GitHub Actions |
 
 ---
@@ -205,6 +207,7 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Fecha | Cambio | Tipo |
 |-------|--------|------|
+| Dic 2026 | Tienda con Kafka: contrato de eventos con esquemas JSON, relay para varias instancias (`SKIP LOCKED`) y DLT sin datos internos, entregados por pull request (1000+ pruebas en total) | ✨ feat |
 | Dic 2026 | Tienda con Kafka suma observabilidad: trazas en Jaeger que cruzan el outbox, métricas en Prometheus, panel en Grafana y logs con traceId, verificados en el CI (980+ pruebas en total) | ✨ feat |
 | Dic 2026 | Tienda con Kafka migra a PostgreSQL 17 (una base por servicio), con Testcontainers y prueba de punta a punta en el CI, entregado por pull request | ✨ feat |
 | Dic 2026 | Proyecto destacado explicado en lenguaje simple (qué problema resuelve cada decisión) y estadísticas actualizadas | 📝 docs |
