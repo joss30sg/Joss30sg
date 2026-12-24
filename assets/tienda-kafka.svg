@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="titulo descripcion" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">
+  <title id="titulo">Cómo funciona Tienda con Kafka</title>
+  <desc id="descripcion">product-service guarda cada producto y su aviso juntos, Apache Kafka entrega los avisos en orden y quote-service mantiene su propia copia del catálogo para cotizar aunque product-service esté caído. Los mensajes dañados se apartan en un Dead Letter Topic.</desc>
+
+  <defs>
+    <marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+    <marker id="flecha-roja" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/>
+    </marker>
+    <filter id="sombra" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Fondo propio: se lee igual en el tema claro y en el oscuro de GitHub -->
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#f8fafc"/>
+
+  <!-- Título -->
+  <text x="600" y="58" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">Una tienda con dos servicios que se avisan por Kafka</text>
+  <text x="600" y="92" text-anchor="middle" font-size="18" fill="#475569">Si un servicio se cae, el otro sigue funcionando · ningún aviso se pierde ni se repite</text>
+
+  <!-- Paso 1: product-service -->
+  <g filter="url(#sombra)">
+    <rect x="40" y="140" width="320" height="230" rx="18" fill="#ffffff" stroke="#16a34a" stroke-width="3"/>
+  </g>
+  <circle cx="80" cy="180" r="22" fill="#16a34a"/>
+  <text x="80" y="188" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">1</text>
+  <text x="114" y="176" font-size="22" font-weight="700" fill="#0f172a">Productos</text>
+  <text x="114" y="198" font-size="16" fill="#64748b">product-service</text>
+  <text x="66" y="244" font-size="19" fill="#1e293b">Crea, cambia o elimina</text>
+  <text x="66" y="268" font-size="19" fill="#1e293b">un producto y guarda el</text>
+  <text x="66" y="292" font-size="19" fill="#1e293b"><tspan font-weight="700">aviso en la misma base</tspan>.</text>
+  <rect x="66" y="316" width="268" height="34" rx="8" fill="#dcfce7"/>
+  <text x="200" y="339" text-anchor="middle" font-size="16" font-weight="600" fill="#166534">Si Kafka falla, el aviso espera</text>
+
+  <!-- Flecha 1 → 2 -->
+  <line x1="368" y1="255" x2="452" y2="255" stroke="#475569" stroke-width="3" marker-end="url(#flecha)"/>
+  <text x="410" y="240" text-anchor="middle" font-size="14" fill="#475569">avisa cada</text>
+  <text x="410" y="280" text-anchor="middle" font-size="14" fill="#475569">cambio</text>
+
+  <!-- Paso 2: Kafka -->
+  <g filter="url(#sombra)">
+    <rect x="460" y="140" width="280" height="230" rx="18" fill="#1e293b"/>
+  </g>
+  <circle cx="500" cy="180" r="22" fill="#f59e0b"/>
+  <text x="500" y="188" text-anchor="middle" font-size="22" font-weight="700" fill="#1e293b">2</text>
+  <text x="534" y="176" font-size="22" font-weight="700" fill="#ffffff">Apache Kafka</text>
+  <text x="534" y="198" font-size="16" fill="#cbd5e1">mensajería entre servicios</text>
+  <text x="486" y="244" font-size="19" fill="#e2e8f0">Entrega cada aviso</text>
+  <text x="486" y="268" font-size="19" fill="#e2e8f0">al otro servicio, <tspan font-weight="700" fill="#fbbf24">en orden</tspan></text>
+  <text x="486" y="292" font-size="19" fill="#e2e8f0">para cada producto.</text>
+  <rect x="486" y="316" width="228" height="34" rx="8" fill="#334155"/>
+  <text x="600" y="339" text-anchor="middle" font-size="16" font-weight="600" fill="#fde68a">Como un correo interno</text>
+
+  <!-- Flecha 2 → 3 -->
+  <line x1="748" y1="255" x2="832" y2="255" stroke="#475569" stroke-width="3" marker-end="url(#flecha)"/>
+  <text x="790" y="240" text-anchor="middle" font-size="14" fill="#475569">entrega</text>
+  <text x="790" y="280" text-anchor="middle" font-size="14" fill="#475569">el aviso</text>
+
+  <!-- Paso 3: quote-service -->
+  <g filter="url(#sombra)">
+    <rect x="840" y="140" width="320" height="230" rx="18" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+  </g>
+  <circle cx="880" cy="180" r="22" fill="#2563eb"/>
+  <text x="880" y="188" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">3</text>
+  <text x="914" y="176" font-size="22" font-weight="700" fill="#0f172a">Cotizaciones</text>
+  <text x="914" y="198" font-size="16" fill="#64748b">quote-service</text>
+  <text x="866" y="244" font-size="19" fill="#1e293b">Guarda <tspan font-weight="700">su propia copia</tspan></text>
+  <text x="866" y="268" font-size="19" fill="#1e293b">del catálogo e ignora</text>
+  <text x="866" y="292" font-size="19" fill="#1e293b">avisos repetidos o viejos.</text>
+  <rect x="866" y="316" width="268" height="34" rx="8" fill="#dbeafe"/>
+  <text x="1000" y="339" text-anchor="middle" font-size="16" font-weight="600" fill="#1e40af">Cotiza aunque Productos caiga</text>
+
+  <!-- Mensajes dañados → Dead Letter Topic -->
+  <line x1="600" y1="378" x2="600" y2="420" stroke="#dc2626" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#flecha-roja)"/>
+  <rect x="430" y="426" width="340" height="62" rx="14" fill="#fef2f2" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 6"/>
+  <text x="600" y="452" text-anchor="middle" font-size="16" font-weight="700" fill="#991b1b">Mensajes dañados: se apartan</text>
+  <text x="600" y="474" text-anchor="middle" font-size="15" fill="#991b1b">sin frenar a los demás (Dead Letter Topic)</text>
+
+  <!-- Garantías -->
+  <g font-size="15">
+    <rect x="40" y="520" width="262" height="84" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="62" y="552" font-size="17" font-weight="700" fill="#16a34a">✓ Ningún aviso se pierde</text>
+    <text x="62" y="580" fill="#64748b">Transactional Outbox</text>
+
+    <rect x="320" y="520" width="262" height="84" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="342" y="552" font-size="17" font-weight="700" fill="#16a34a">✓ Nada se procesa dos veces</text>
+    <text x="342" y="580" fill="#64748b">Consumidor idempotente</text>
+
+    <rect x="600" y="520" width="262" height="84" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="622" y="552" font-size="17" font-weight="700" fill="#16a34a">✓ Funciona con varias copias</text>
+    <text x="622" y="580" fill="#64748b">Varias réplicas sin duplicados</text>
+
+    <rect x="880" y="520" width="280" height="84" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="902" y="552" font-size="17" font-weight="700" fill="#16a34a">✓ Todo se puede rastrear</text>
+    <text x="902" y="580" fill="#64748b">Jaeger · Prometheus · Grafana</text>
+  </g>
+</svg>

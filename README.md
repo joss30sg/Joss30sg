@@ -4,6 +4,12 @@
 
 **Desarrollador Full-Stack** · .NET (ASP.NET Core) y Java (Spring Boot) · Angular y React · Microservicios en Azure
 
+🏦 **Más de 6 años de experiencia** · llevé aplicaciones .NET, Java y React a **CI/CD en banca**
+
+[![Probar demo en vivo](https://img.shields.io/badge/%E2%96%B6%20Probar%20demo%20en%20vivo-Carrito%20en%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://tienda-demo.grayground-6c0fcb6d.eastus.azurecontainerapps.io)
+[![Proyecto destacado](https://img.shields.io/badge/%E2%AD%90%20Proyecto%20destacado-Microservicios%20con%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)](#-proyecto-destacado)
+[![Todas las demos](https://img.shields.io/badge/%F0%9F%8C%90%20Todas%20las%20demos-3%20proyectos-2EA44F?style=for-the-badge)](#-demos-en-vivo)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josephsagastegui/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github)](https://github.com/joss30sg)
 
@@ -33,7 +39,7 @@ en **Angular/React** y despliegue con **Docker** en **Azure/AWS**. Me enfoco en:
 | **Backend .NET** | ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white) ![Entity Framework](https://img.shields.io/badge/Entity%20Framework-512BD4?style=flat&logo=dotnet&logoColor=white) ![Dapper](https://img.shields.io/badge/Dapper-512BD4?style=flat&logo=dotnet&logoColor=white) ![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat) ![Coverlet](https://img.shields.io/badge/Coverlet-512BD4?style=flat) |
 | **Backend Java** | ![Java](https://img.shields.io/badge/Java%2017-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white) ![Spring WebFlux](https://img.shields.io/badge/Spring%20WebFlux-6DB33F?style=flat&logo=spring&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white) ![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=flat&logo=junit5&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white) |
 | **Bases de datos** | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![H2](https://img.shields.io/badge/H2%20%2F%20R2DBC-09476B?style=flat) ![Testcontainers](https://img.shields.io/badge/Testcontainers-291A3F?style=flat&logo=testcontainers&logoColor=white) |
-| **Frontend** | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat&logo=reactivex&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) |
+| **Frontend** | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat&logo=reactivex&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white) |
 | **DevOps y nube** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat&logo=opentelemetry&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white) ![Jaeger](https://img.shields.io/badge/Jaeger-66CFE3?style=flat&logo=jaeger&logoColor=black) |
 
 ---
@@ -46,10 +52,11 @@ Puedes probar estos proyectos desde el navegador, sin instalar nada:
 |---|---|---|---|
 | 🛡️ Productos de Aseguradoras | ⚙️ [Backend Swagger en Azure](https://product-service.bravesmoke-0e1e50b8.eastus.azurecontainerapps.io/swagger-ui/index.html) | [Crud-con-Java-17-Productos](https://github.com/joss30sg/Crud-con-Java-17-Productos) | Documentación de la API reactiva con Java 17 · [guía para ejecutarla con tu `.env` o desplegar tu copia](https://github.com/joss30sg/Crud-con-Java-17-Productos/blob/master/docs/ejecutar-y-desplegar.md) |
 | 🏭 Gestión de Inventarios | 🖥️ [Frontend web](https://inventarios-web.onrender.com/login)<br/>⚙️ [Backend API (Swagger)](https://inventarios-api-a4pa.onrender.com/index.html) | [GestionInventarios](https://github.com/joss30sg/GestionInventarios) | Aplicación completa: búsqueda con autocompletado, ajuste de stock e historial de movimientos |
+| 🛒 Carrito de Compras | 🖥️ [Tienda web en Azure](https://tienda-demo.grayground-6c0fcb6d.eastus.azurecontainerapps.io) | [APiCarritoDeCompras](https://github.com/joss30sg/APiCarritoDeCompras) | Tienda completa: crea una cuenta, compra con una tarjeta de prueba (no se cobra nada) y sigue tu pedido hasta "Entregado" |
 
 > ⏱️ Usan planes gratuitos: la primera carga puede tardar entre 30 y 50 segundos mientras el servicio despierta.
 >
-> 🔑 Las credenciales de las demos son privadas: para probar con tu propio usuario, ejecuta el proyecto en tu máquina siguiendo el README de su repositorio.
+> 🔑 Las credenciales de las demos son privadas: para probar con tu propio usuario, ejecuta el proyecto en tu máquina siguiendo el README de su repositorio. En el Carrito de Compras puedes crear tu propia cuenta desde la pantalla de registro.
 >
 > 🧪 La API de Gestión de Inventarios se puede probar sin instalar nada: en su Swagger ejecuta `GET /api/Auth/demo-token`, copia el `token` y pégalo en **Authorize** (acceso de solo consulta).
 
@@ -73,13 +80,12 @@ sistema de mensajería interna. Cuando se crea, cambia o elimina un producto, `p
 `quote-service` lo recibe, mantiene su propia copia del catálogo y con ella **cotiza compras aunque el otro
 servicio esté caído**.
 
-```mermaid
-flowchart LR
-    A[product-service: productos] -->|avisa cada cambio| K[Apache Kafka]
-    K --> B[quote-service: catálogo y cotizaciones]
-    B -->|avisa cada cotización| K
-    K -.->|mensajes dañados| D[Dead Letter Topic]
-```
+<p align="center">
+  <picture>
+    <source media="(max-width: 1179px)" srcset="assets/tienda-kafka-movil.svg">
+    <img src="assets/tienda-kafka.svg" alt="Cómo funciona Tienda con Kafka: product-service guarda el producto y su aviso juntos, Kafka entrega los avisos en orden y quote-service cotiza con su propia copia del catálogo aunque product-service esté caído" width="100%">
+  </picture>
+</p>
 
 **Qué problemas reales resuelve:**
 
@@ -117,7 +123,7 @@ y cotizarlo con el mismo token.
 | Proyecto | Qué hace | Tecnologías | Pruebas | CI | Enlaces |
 |----------|----------|-------------|---------|----|------|
 | **🛡️ Productos de Aseguradoras** | API reactiva del catálogo de seguros con JWT, roles y concurrencia optimista (ETag/If-Match), desplegada en Azure Container Apps con su imagen en GHCR | Java 17, Spring Boot 3.5, WebFlux, R2DBC, Docker, Azure | 165 | [![CI](https://github.com/joss30sg/Crud-con-Java-17-Productos/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Crud-con-Java-17-Productos/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/Crud-con-Java-17-Productos) · [🧭 Cómo probarlo](https://github.com/joss30sg/Crud-con-Java-17-Productos/blob/master/docs/ejecutar-y-desplegar.md) |
-| **🛒 Carrito de Compras** | E-commerce full-stack con login JWT, CQRS y pruebas | ASP.NET Core 9, MediatR, Angular 21, xUnit, Vitest | 234 | [![CI](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/APiCarritoDeCompras) |
+| **🛒 Carrito de Compras** | Tienda full-stack con pago idempotente (no cobra dos veces), 3 formas de pago, stock real y seguimiento del pedido, desplegada en Azure Container Apps con despliegue automático | ASP.NET Core (.NET 8, 9 y 10), MediatR, Angular 21, Playwright, Docker, Azure | 268 | [![CI](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/APiCarritoDeCompras/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/APiCarritoDeCompras) · [🌐 Demo](https://tienda-demo.grayground-6c0fcb6d.eastus.azurecontainerapps.io) |
 | **🏭 Gestión de Inventarios** | Sesión segura con refresh token, kardex, ajuste de stock con control de concurrencia y reportes PDF | .NET 8, EF Core, React 18, SignalR, Docker | 152 | [![CI](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/GestionInventarios/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/GestionInventarios) |
 | **📋 CRUD de Pedidos** | Gestión de pedidos con JWT, roles, FluentValidation y Serilog; se prueba con SQL Server o en memoria | ASP.NET Core 8, EF Core, SQL Server, React 18 + Vite | 128 | [![CI](https://github.com/joss30sg/Crud-de-Pedidos/actions/workflows/ci.yml/badge.svg)](https://github.com/joss30sg/Crud-de-Pedidos/actions/workflows/ci.yml) | [📂 Repositorio](https://github.com/joss30sg/Crud-de-Pedidos) |
 | **✅ API Gestión Tareas** | API REST full-stack con casos límite, rate limiting y health checks | .NET 8, EF Core, React Native Web + Vite, Docker | 102 | [![CI](https://github.com/joss30sg/ApiGestionTarea/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/joss30sg/ApiGestionTarea/actions/workflows/ci-cd.yml) | [📂 Repositorio](https://github.com/joss30sg/ApiGestionTarea) |
@@ -133,16 +139,16 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Práctica | Dónde se ve |
 |---|---|
-| 🧪 **1100+ pruebas automatizadas** | JUnit 5 y Reactor Test (165 en Productos de Aseguradoras y 287 en Tienda con Kafka, con Kafka embebido y PostgreSQL en Testcontainers), xUnit, Vitest y Jest en los 7 proyectos · pruebas de integración de la API completa con `WebApplicationFactory` en Gestión de Inventarios |
-| ⚙️ **CI en cada cambio** | GitHub Actions en los 7 repositorios: compila y ejecuta todas las pruebas · en Tienda con Kafka, además, una prueba de punta a punta con Docker Compose · cambios grandes entregados por pull request |
-| 🏗️ **Arquitectura limpia** | Capas Domain, Application, Infrastructure y API en 4 proyectos .NET · pruebas de arquitectura en CRUD Inventario y arquitectura hexagonal verificada por pruebas en los dos servicios de Tienda con Kafka |
+| 🧪 **1100+ pruebas automatizadas** | JUnit 5, xUnit, Vitest, Jest y Playwright en los 7 proyectos · PostgreSQL real con Testcontainers en Tienda con Kafka |
+| ⚙️ **CI en cada cambio** | GitHub Actions en los 7 repositorios · pruebas de punta a punta con Docker Compose (Kafka) y Playwright (Carrito) |
+| 🏗️ **Arquitectura limpia** | Capas Domain, Application, Infrastructure y API en 4 proyectos .NET · arquitectura hexagonal en Tienda con Kafka |
 | 🔀 **CQRS y programación reactiva** | MediatR en Carrito de Compras · WebFlux y R2DBC en Productos de Aseguradoras y Tienda con Kafka |
-| 📨 **Mensajería con eventos** | Apache Kafka en Tienda con Kafka: outbox transaccional, consumidor idempotente por versión, orden por clave y dead letter topic · varias réplicas sin duplicados (`SKIP LOCKED`) · contrato de eventos con esquemas JSON · mensajes del DLT sin datos internos |
-| 🔭 **Observabilidad** | Tienda con Kafka: trazas distribuidas con OpenTelemetry y Jaeger (la traza continúa a través del outbox y de Kafka), métricas de negocio en Prometheus, panel en Grafana y logs con `traceId`, todo comprobado en el CI |
-| 🔐 **Seguridad** | JWT y roles en las APIs · BCrypt · rate limiting · ninguna credencial en el código (user-secrets y `.env`) · en Gestión de Inventarios: token de acceso en memoria y refresh token en cookie `httpOnly` con rotación y detección de reutilización |
-| ☁️ **Despliegue en la nube** | Productos de Aseguradoras en Azure Container Apps, con la imagen publicada en GHCR · Gestión de Inventarios en Render (backend en Docker y frontend estático, definidos en `render.yaml`) |
-| 🧮 **Integridad de datos** | Control de concurrencia optimista (409 Conflict), una sola fuente de verdad del stock, salidas que no pueden dejar el stock en negativo, migraciones de EF Core y kardex auditado en Gestión de Inventarios |
-| 📏 **Calidad medida** | Cobertura mínima exigida en el CI de los 7 proyectos (el build falla si baja): 70% de líneas con Coverlet en los 5 proyectos .NET y con JaCoCo en Productos de Aseguradoras · en Tienda con Kafka, 80% de todo el servicio y 90% de los casos de uso en líneas, instrucciones y ramas, con 100% real en ambos servicios |
+| 📨 **Mensajería con eventos** | Kafka con outbox, consumidor idempotente, orden por clave y dead letter topic, sin duplicados con varias réplicas |
+| 🔭 **Observabilidad** | Trazas en Jaeger, métricas en Prometheus y panel en Grafana en Tienda con Kafka, comprobados en el CI |
+| 🔐 **Seguridad** | JWT y roles · BCrypt · rate limiting · refresh token en cookie `httpOnly` · ninguna credencial en el código |
+| ☁️ **Despliegue en la nube** | Azure Container Apps (Aseguradoras y Carrito, este con despliegue automático por OIDC) · Render (Inventarios) |
+| 🧮 **Integridad de datos** | Pago idempotente (Carrito) · concurrencia optimista, stock que nunca queda negativo y kardex auditado (Inventarios) |
+| 📏 **Calidad medida** | El CI falla si la cobertura baja: 70% en los 6 proyectos .NET y Java · 80% y 90% en Tienda con Kafka (100% real) |
 
 ---
 
@@ -166,14 +172,6 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 ---
 
 ## 🎯 Cómo Trabajo
-
-| Backend | Frontend | DevOps y nube |
-|---|---|---|
-| APIs REST escalables | Componentes reutilizables | Git y GitHub Flow |
-| Repository, Factory, CQRS | RxJS y programación reactiva | Docker y docker-compose |
-| JWT y OAuth2 | Interceptores y guards | CI/CD con GitHub Actions |
-| Pruebas y cobertura | Diseño responsive | Azure y Render |
-| Optimización de base de datos | UX/UI cuidada | Linux |
 
 > *"El mejor código es aquel que otros desarrolladores pueden entender y mantener sin necesidad de hacerte preguntas."*
 >
@@ -207,6 +205,8 @@ Todo lo de esta tabla se puede verificar en el código y en el CI de cada reposi
 
 | Fecha | Cambio | Tipo |
 |-------|--------|------|
+| Dic 2026 | Portafolio más fácil de leer: accesos directos a la demo en vivo y al proyecto destacado, más de 6 años de experiencia y CI/CD en banca al inicio, prácticas comprobables en una línea cada una e infografía del proyecto destacado, adaptada a celular y tablet | 📝 docs |
+| Dic 2026 | Carrito de Compras con demo en vivo en Azure Container Apps y despliegue automático (OIDC): pago idempotente, 3 formas de pago, seguimiento del pedido y 268 pruebas, incluidas 13 end-to-end con Playwright | ✨ feat |
 | Dic 2026 | Cifras revisadas contra el CI de cada repositorio: 1100+ pruebas (234 en Carrito de Compras) y "conceptos de DDD" en lugar de "DDD" | 📝 docs |
 | Dic 2026 | Tienda con Kafka: contrato de eventos con esquemas JSON, relay para varias instancias (`SKIP LOCKED`) y DLT sin datos internos, entregados por pull request (1000+ pruebas en total) | ✨ feat |
 | Dic 2026 | Tienda con Kafka suma observabilidad: trazas en Jaeger que cruzan el outbox, métricas en Prometheus, panel en Grafana y logs con traceId, verificados en el CI (980+ pruebas en total) | ✨ feat |
